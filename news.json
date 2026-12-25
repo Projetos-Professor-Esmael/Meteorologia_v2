@@ -1,354 +1,361 @@
 {
- "generated_at": "2026-12-25T01:16:44.429235+00:00",
+ "generated_at": "2026-12-25T10:20:54.941368+00:00",
  "items": [
   {
-   "title": "Onda de calor em SP: Defesa Civil alerta para temperaturas altas nos próximos dias; saiba como se proteger",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMWVINlExaXJKeDQ1U2wtOWxRb2w3dko0cVNkaGJjc0ZodlgweU9yMnl6OHlmZXFtUElxMWk3UFFhdDZHMUw5NHlHMzlZS1BiQUY2b2RITktmRm8tbkxXUkhtMnZMUXBiT0RuZV95WlRzZFJKd2w5QWxMZlVJWEJITGhUa0hsRnpqUzAyMHBLRVhUWGMyQTFSLVRUSlJfa1RsYmZydVEwYkxJSUhfLUgteEtCZDBQMTZHbnp2SkItekk4VGZDb0lZSTRLQ0xtVHE0TkRFdk9IWm8?oc=5",
-   "source": "agenciasp.sp.gov.br",
-   "published": "2026-12-25T00:16:59+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Chuva no Natal? Veja a previsão do tempo em cidades de Rondônia",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY1JhdXY4dW1teXF3T1dmMklMeWhla3pLQ3dDQzhiTkdfbjA5ZHpoNFUxU3h2ZlF3bzhadU1nNFRxaU1DTnA1OEh0RjdUOUF3WHJaazdMS2R3d1c4U1B2Vm5VRkwzMFJrQ0hkU1d5LWp3RlMyYnFZa2xCUDFoTFVXNERQQmExTWRKN3BPOHZZT0psSWF0LUk4d3M1MlBPR29kbnNTRnB5eDdOblVoQXQtZlBGUktGQzE3Z09qLWlPWUxIZTU3dGYtNkZJNUdZci1KU1pHb3AzRFNGU1dlZUE0NnYzYTNMZ9IB9AFBVV95cUxQUE5SRVowY1ZaZnVpMnJjeFc1cmNESXRjRUdxS0RVVEhyMjlTRnJ4eEZDSmw3Wjk0SDhWNDRqTlJtY3d4UDZNMnYyRzVGQndfVWxzekFxZFN4X19oa3pmYXJrUmxLVjhaWWM5enVpZ250MDhBLTNFVmRDTml5OXBQSnZIMG51Y0ttZlJZaUZ2UVZKV3lNb3N0am1xV0tQUlpGdldKSmlVdUlfU0FTc2poUG84ekJ0Mmo2MHZhMTdJM29Nb09sS1ZDTXRKOWZ0bE9RaXltRi1TSkxUd2hVNUZZb1dUSk1Kenk0SUp2dHlwcEVXRXc4?oc=5",
-   "source": "G1",
-   "published": "2026-12-24T23:07:28+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Veja a previsão do tempo no Espírito Santo no feriado de Natal",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQemR2MkxtaHZyTTE4cTlYMXRiQjJXbTJJa3p1bDBLa3Jsb2pWd1NpX2xvRDJZQktvbGpUYlNHRFVYQTI0MnFrN25zcWRvWWZONTNXOXhWTDJxMV9SdUlpZ2dDb3dCQUJBWEJGNUZ6Rm9UNnhZazNEQmN1bnhaVXJvT1doRzBEdnQ3amxKVHUtNGNmU3gzNUlmUUVHMjdDb1NsY2gybjlCTmdiWlNoOFVhcW9ZM29kdFFVdEdReGw1ckxXVGdzSExmczdJbDJ1SzZZQzN5allXTlRSUjDSAeoBQVVfeXFMT1I1OGNJMnh3bHo2anBqcHhhN3VLdDJ1OWtMRXFuX2pOc254RTg0WHZyWkE5ZExhYVZRX3RpdU9GaWYxTDJnYjNCTTF1emppeFBiRGhDbFJiMFBtY0NNN2hJZ0RhdHIwNUFBTTJ2NnRRQUZlODZNVnFnSUJkVkhqam5UVzlVX05WQWZXdndmdDhjT2dhREFtbzdmZHNsUjh5NEF1aUpEdlpwZ0tZRy13Nm5maW5sRWozaWxCMmc2TVp0ZFdOa3VwTHhDOFY2d3ZZaDM2LVphNngxOVotQmUwSlUyb2VNSGlaZVN3?oc=5",
-   "source": "G1",
-   "published": "2026-12-24T23:05:58+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Confira a Previsão do Tempo em SC",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWWN2VlVXRmZNUzg2NS1FNDJyakJHcVBTc1JraktIZFdWUUhQdTZOWlZsb0hGQ25aWlpuRldWN0FhLUdNTWdINUVqNDZWcEtvNXFUdHpsTGltNi0yWE1pSG1oak81R1VwdjkycHU3S1Uyb3d4cGdQQml6RVVqRkdiZElIMmZ2aGk3V013WmpOVjBZMHB6VmFGaWlXWG1Fbm9xSURhY0xwN2RDdzVuNGd0b19KSdIBwgFBVV95cUxQTFFGVmktVTZWd1Z1TXN6THJqRW1xdV8tSVo2eW5EUUNIS1NUajB2aHVDUkR6XzVLQnZXSE93Rk1iMGNxSEJYNENyLXJnbFc1Q05WcWRyZ0NObk1MeS11YlE5ZmN0THJ1Qm5OU2ZSVjVNOFh3dGt1ejdyN1o1OV9sWV9MSVBMMUp4QXBlR1N2SUJZSmxwRFQxdXBNT3Y5ZmJvQ2VXOVd3RDRMR2Q3Qm1rWXRhUUx6SnN1dkhudHMtbjNaZw?oc=5",
-   "source": "G1",
-   "published": "2026-12-24T22:50:10+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Alerta vermelho por onda de calor atinge 15 estados com previsão de mais de 40°C no Natal",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck5SVGNneHlaQWdldDU3bFJiSFFKNFdXRGNVbVVXNjkxWWVxNTZOMF9WcXBjeU1icFZlZkV2bmFWMlh6OTFSR3Nfd3NOV2dmdU1seWRLY1pYamhlUXZfTjNnM3pPZUlFZ0FzcGpMb3AwZUdiRU9GV21qVWFkWmJXeS1sdmQ3WmJVZEttMzdlUHJOTVZPcnY4MVl4a2ZNTDBBeUNMOFBrMHZjcWR5UUE3dWpYZ2dzNzVDUGVqSnUzQQ?oc=5",
-   "source": "NSC Total",
-   "published": "2026-12-24T22:50:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Veja a previsão do tempo para o feriadão",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRUU3cm9XazV2ajBqdk5vdVhNUWVmdzB2cG5zdXJuTlFlWXV5dDl6SHF5U1VFNWhHN0tWVk9nTVVEaHhEN0pkRFBicVpFcTBZSVFRejZBN0RpZ2FNZTc3eUNYNGdYVnJLTUZHaHYyQVgtd3RKNEZ5b2JFVnpxdmJZQVR6QzE4aWFpOHB6VGc0bmswemtTMnhxaGpsRzkzc24zZng1T0FuaVBWbnhEaWwxaHNpNnZiWjlraGx2Z3RPUmbSAc8BQVVfeXFMT2dQY2NKOWNocFNiWGNyYmYxRTRpejk0UW9tdG1Mb3pReUJFaGJUNVJlbkZEYVVhVjZCcmV0dUc5WmJ3bS1ld1BxVEl2Q1BGbzlNWE40bmYtRU9wMFNGT0ZnRVhHY0xQOG96cDhlbDEzd1U4cW1YR3JTQTFlQ0NpcXRNbng0aklWSUx2Rmc3M0xfa09DMHpkVk9zQzhTUmFWM3RjQURmUGZLTXNiRzYyclk4NFp1dXhDRElIVGE2VUl2MDhaVmo0aW01cTRxa2ln?oc=5",
-   "source": "G1",
-   "published": "2026-12-24T22:23:40+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na Região Sul nesta sexta-feira (25): Natal tem trovoadas nas três capitais e calor de 37°C em Florianópolis e Porto Alegre",
-   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVnotNmlSOF9IbVNUTFMzZ1duLXNfUUkyZEZIbDh2VTZoNHBMMlF1YXdaU0MzLXZtVFVMX0RXRENZQ05lZ1JUVTVXaWdRWUNteXFnWVlRRTNSdXlKR2k3NzAwcm9uOGhUclA0Z3FsNjdjek5nbUowb3haRWN5c3ZqaHNuOXlCS3ltMTE1UTNuQ0V5WHpQNm1MQWpRNG5NR3FhTzFwUG9JZnZhUzhEbGt5Tll2QzdYQU5Yay1WbnZvaG9BNEtfYTNYVFJVNUtadkw3NkZxd3E2OUFYOFRRTFJNUkRLLUIyYWNjZVhYYUM0OG5pbklpYzlLWTFiR1BsOExodlHSAYcCQVVfeXFMUEtrQTJHeWVJcDJhZUwzSndScjMxSFczSEV2LWdIczZUWkhwT285S3dNY3lqcXJrbHBJaVlEVUtfRTlpUTdDcElaam5QelFaZ0lGZjFWSnZNZ3hTVUY3c3VFbEo5V0ZkN1NJSVJRNHVNVjJadTFYQ2lHQ0ZySUtBY05zMmktb3FDTW5HTXUwb1FzSldxRmx2WmNoS3NSYjJ1QUhobWMtbTJLc3FKYzVwUVo0UHBib3RSMk0xOFZSYUJGUVdtdmlqWlRURTVuS0U3YVEyem1NTldmXzZNTGw2elRqTjlMcnBBQ2V5VzFQblU1YTI3cHJvUE1VWWlqeWJGVm5XLXJCMWM?oc=5",
+   "title": "Previsão do Tempo: Arroio Trinta/SC tem pancadas de chuva e máxima de 36°C",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDhJQm5PQlYwRDMzNGVSb0V6SUl6ZktzU0l4V2pkODFJYW0xcmpHT2xfcEZhNWRMdF84TnR1MnBCRHhIMEFkTkdKVzNuNnhnUDJNOG9fbnZyNkc0b0s5YjJhazJfd1U3cjBKRDRNdEcwUkw1UzN1Y1diU09PQkNCSUNlcGpvWVNpaEdFVEd3X2hNOXd5eXdkSGtmRFdhdXVqdGlvNnV0aU1QaXfSAbABQVVfeXFMTlZZX3FEZC1oLTFDcUJJalNHNEtvQWM0eXNYNkhENkI5RWZuMzZDMXBqbllmcUp2ZWJybUhFbGpWbERJckNGbTJYNGtlQzBsRUtNdi0xNDhnc21UOHNLS184dzZZZlB2TURlWmZ5VDFKOFdYTWc4Y3NqQ21FdDhBZkJHRC0xZGNvZVdFT1Znc0VYNWRIVXZEaG82T292YXVWdUlmcEppcFNyTzBJdVpiNm0?oc=5",
    "source": "Brasil 61",
-   "published": "2026-12-24T21:40:00+00:00",
+   "published": "2026-12-25T09:50:55+00:00",
    "scope": "Brasil"
   },
   {
-   "title": "Previsão do tempo no Centro-Oeste nesta sexta-feira (25): Cuiabá sobe para 39°C e Goiânia tem umidade de 25% no Natal",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWZHVHdwa04ycG1VNzRDUFNsZ1RzenJPTjhfNDlMQjllUG1ZaVBkVndUVC00Ny1jaG5iV3V6c0l3eEpZU1dUb1F0cFQ1OXBFbmdLa1laQ2hzLXkxOW81WXlqaEMtaHAxb1NjaTJCUWNzWlhIaXE2MG1hc0E4SWlNU0F1WHdFMUhtS01NRkJOZXJ6eTNVZTM0XzZabVZuVTRRQXhKV19RYUxtSzhUWHJOcVZ2MmwyRHhIenRGcUdYd1F5UG1sSzRaVEs5NUxNaS16VTV0dTNCLTZjZkhHb0hZZ9IB5gFBVV95cUxPdll5WEhKeWo5ZE5CdkhKS3JidW96Z2gyeGVscjN5R2RlYVpZakZQSWRnbW9iVHZ6b0paeUUxV19pdng5Y0UwU3BiMnVkcFlTSGx4MTBmZzNTM1BFTXA4ZkVjbDR6LXFXR0NhSDVGdVUycTRkcXljUXZGM1NYSG0zVjZLbWkxU3c2bUhCbGVPdHFQZVE1bHVuR1RpQkwyMFFMdHZ2Nlo0eVliSE93dzRFdWJYdkxBNXBMSTdRWnB2SUMwUFhVNzJkRVp3RFo4WmtPVWxtZ0dla1VTXzNPUFNNYXEwVWl5QQ?oc=5",
+   "title": "Previsão do Tempo: Santana do Itararé/PR tem chuva isolada e máxima de 35°C",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdXN1UDlnRUlsdEJTYzl3WFZSM3phNVBua3B6U1dkR2h5VzN5dEtiOGRGZElNbUJjX3VsUjFrLVFyN1djTHRoMlA2Y0pZY1hBU0hRYjlHVGpTRmpuMndyMno4MzVHb3l6ZE12TWxXWHdPbE5Vbk85aTI5Tmc2WWtZbWVoS0NHaUNSMDM3TXBlTlg5T0hGdUN5UDNpMzEzOVQyQ1ZQb2VWeElYNk960gGyAUFVX3lxTE9Oei15MnZsWFljdm9nV3VDVUVjaVVyelVCY3FmallkMF9pZkp5MEV0M05BdjE1ejN3SGdVLWJ4VEF4YldHNzI2a1dFVzlHX2dlcjhnMVl6YjA1aVRIM3FsN29QdkI5LUI0d2JhNjd5aUx3ZzNVOTJEZ2lyRktDMEk2VnpJVmVoS09sM1FaY2RZU2ZJckh1TDNJQnZReE14VFk1a3ZvZmY3NjEtNGFQYkkyQmc?oc=5",
    "source": "Brasil 61",
-   "published": "2026-12-24T21:30:00+00:00",
+   "published": "2026-12-25T09:31:08+00:00",
    "scope": "Brasil"
   },
   {
-   "title": "Previsão do tempo no Sudeste nesta sexta-feira (25): Rio mantém 40°C e São Paulo chega a 38°C com trovoadas no Natal",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZldLWm40dmNqQjFqdkx6SkNidHJpV1lSN25pQUtPcS1ySHZHTEhpZFM4THNubDdYdnFYVEY1UFE0YWN6VGIyWVFKX3Q2TDAtaUZOOUQyV0dGeXFmZG1wNWFmLUVpUEpINGM5bHk1Z0RJT0hkM2tBR2w4UjNTejBBNDY0b1N0UUJraU1jcDFaUnV3eUxEMU1tRXZ5eGdCSXRjLThmZVFVTnpmamV4eV9GenRoSDZtcE96UlZvWW5oS1N2MWg4Nmw2Ym55U29rUmhxLTVHbjU4QjZGallxM1NBSdIB5gFBVV95cUxOeV9HWk8wOGJ0clJTbVlMU3JHVWMwWC0xU1piOWpnb3VaRmJIbjFvVi1vRkRzSFhVSVA0LVdtMHc1bFlncnc0THVqamhOWHlwRXlvZDRWaHRSNXY1MHFaUEhnc2lKZWFrSU43a3VkYTVBTWM3NkcxVTVfWFFmVjA1aDVRQ3BxZlpidXI3RmtWakxMUGhsU0FfdlkyWndPZERIQkZTbzlqcDNfT3V2Sk9tYklDbkx6SlNiUER1LXFDRE95ZkJQX2w3WS1CQXlKQy04VXhKOFJxYzZXRjFxSlZKbzVzdnAyZw?oc=5",
+   "title": "Previsão do Tempo: Linhares/ES tem sexta com poucas nuvens e máxima de 35°C",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWVhUMzF3el8yLXhiaUN6dHBzZ2NTSHZKVmZsWGJzT0ZNSmoxRWkzZVhTcjRrTjR0MHhUMWtBNEI3cXh6eGYtcFBpMUx2Y3gwd0Z0NWxKdXk3Mi16MWgyWUplZVZjNUZKZElEd0pXdzFWaG9JaXJBT1RtS0F0Q0FxTWtleVN6MzBUR0VpZmI4YURPN0dnYWtzLXBvTUJmd2xiN0x4a1lNR0QzZDAw0gGyAUFVX3lxTE9JYVZCT2xYVDZJUzVubm9rck4wR20tSkVYSklkMEdnV1BGSVJEbzhRTW4ybHZNZUxjVFlCNzVvRnFOcUtqcTFVSUpaSU5MZUx6dWprRTVrRzJjTjlMLXhxWW5BbGwzbHYwX0NOUjRWeEVqWTA1alZEWkxnenNpc1I2Q0E1bjh1NGNkdUYxZ2lCRjFxcWNCZHRLVTdkRkpkZl9VYTlDaks1Sm42VkY5QTFDYmc?oc=5",
    "source": "Brasil 61",
-   "published": "2026-12-24T21:20:00+00:00",
+   "published": "2026-12-25T06:35:28+00:00",
    "scope": "Brasil"
   },
   {
-   "title": "Onda de calor deve elevar temperaturas até segunda-feira; veja previsão para o Natal",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmNkWXYtTnNwdkgwblNrTTB5MFlyc3NZTjVadVdyUXh4ZWxiWlVWeFR2Q1hhMFhpZzlHOXZONUc0Y2lveXEzaHNTMDZqS2VYSFo1OEZ0aXhoQS1VcExmM1JkM2RCNlNHODZpUmRnUTBSejkxUS1EeHZsdXh0WXlhVlphSi1saTdGaEkySVc2SmtKeEVNQ1pLMjdYOUMyZ09YVDN1N05ycDczUERoUElLTUZ1XzJvdw?oc=5",
-   "source": "A Notícia do Ceará",
-   "published": "2026-12-24T21:12:17+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na Região Norte nesta sexta-feira (25): Natal mantém trovoadas em seis capitais e calor de 37°C em Boa Vista",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSkhaV0laZWM5bFc3elNLTEV2bXg5UzAwN3ZKa2NSSDBmTG5lU0pkN0tVZ0hjUGp0NnRLN3k4VGJ1bzNicmhxeF9vdjFFXzJxVDJ2Ui1UYmR5QVBzdUlCYnlzanlZT1Nab1VJdWNMOGZTX215V3RSUU9TQU14WTV4Rzl2R1pEdUJOZy02dGhhM2hQNkNQVWhReUpWMGk2UXBpWVlaMG9maFplTWw0YWRhZFdOZUxJRDViNmNVNEtsdVZ4MkdnSy1WZGpBaTktaVl1N2hiUHFVZHk1UzVHUklzMmhpSUtNWmxMMXUzMVp30gHzAUFVX3lxTFAwdHpoNEhPT3pXQTlEcUxBQW5qaUNpbFlVam4wSksxaGlvMHdaQnoxU0xsQXhPMldqNkZvQkxxZzlxTlBIdjhheDNKMklTeEZoN2VNempRU3JMajYxa3QzRzd4NUx2bk1kSnJGUlNKUDZiRlRoQ3ROVlBOSlhEUHl6VXo4dkdZQ1ItS1hqYjBQQlFEWlhpbVdYeFhGTXZpSmhLNlNKbGlSQVlpelZmaE5mdnZnLTh2bDE5X282VDVmRkJRM0hrSlBTWVV0SlA3d1RLeV81MFlvYklFSmsyZEJCV1RlbWhBV2xfVWFOeEhveVltRQ?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-24T21:10:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo no Nordeste nesta sexta-feira (25): Natal mantém trovoadas em Teresina e tempo seca em sete capitais",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTkh1dWVSZTFLOXkzcHA4RjAtRzR5bTEwalA4OTBGUUNYYUt5aVhUU3ptVG1TWnUyQ0ozUThCblg0QXh6RlJxaXJRUkZMYml1Ui1ieTl0QThYN29LTS02TmU5bDlmWEN3SUlZdUpoajhydFpURlNuZGpMVmd4TVVRMTBGU1g2VkpMMlFDZl9fYzhVSnFCU0F2eC1CcURBeXRCNXRUZFFqQ3dZM3hDM0Z5LV9VLUI1MEkzV0FjTjBXTlUxb3lOLU9OajFNYTRGckpGN3VpT3FISXBLeGw5WUkzMENETdIB6AFBVV95cUxQUzRJWEpzaWp6T29ab2JHNW9mb190VWpnd2tjbmNPcTVJVDhUcTc0TFJ5TWt2eFhGbTNoWVVXVHo5Z190ZDJLckdYbmpUOFVIRDJ4QVhobWlCMUNQemRBUTE0Y3JUWjVzUE9uSWRCeFdPWGVpaVhTTC1hbHRJckxNREM5S2ZDN1BpWW1RTGxXZFMwNDZpLUR0akw4RDdwVDl2bTI2dWJrNVc0TkZkU1phMVpySko1SFdpUmJ3el80SzYxM2hEa1NFVnNQUnFxVG9JemFZZER6V0p3dVBINkFESzBWN0RDMElY?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-24T21:00:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Natal será de calor e abafamento em São Paulo; veja a previsão do tempo para o feriado",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0dqckxfYjZ4dUptbWNVdFNibXgxbXZwR2RhZDhmaFBwa1JuZjF6VDZ2X0lvd2JyR3N5OWFpcXJUQUxhaG1uVXdOOVNtUDgtUUJrcUx5MmJ0YVV3NjY4bVAxSU5vdTBfU3AwNGZCOV8yOW1kcXMyS2J0U2ZzOEhIMjEzZkN4SnhiUWdqTTlfeklXM2lCaUVUcUQ3eC1lajAtTGV3ZFhNalR5UTh1cTloYXZQTGZIdlZfVUZOZEUwaTZCM2M?oc=5",
-   "source": "VEJA",
-   "published": "2026-12-24T21:00:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Central para sexta-feira (25)",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR1lWLVRCQ18xLXFYdVg4eG9mNG5EMS04UUdlT2xzTnFhQjZnUzJfaklHVURranBJc24yRzktN2Q5UjhCczFaQU40OHlxUndUOVhnelBGUWg2Z2dwVl9EQVFMMFZETjNkdmpJMkx5NWlONlg1Z2JEN3ZpSlZPZWdFNzI2dXI5aGdQeHRBZlNJLU5LNVNLY3pia0dqM2lhY2k5SDFVM2NoTkVfcC1V?oc=5",
-   "source": "Jornal do Tocantins",
-   "published": "2026-12-24T19:17:52+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo no Entorno do Distrito Federal para sexta-feira (25)",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTzJWdW8xNkxlMllTYlI2dWN6YmhSRjVDTW9PYlVTSzJxQzcxc0Y2RTJSd29nbTZUMlZLVW81ZDNIQ1ZtTUNwcUdkdWRxNkg0cV84ZGxfX2RUWndDUGJmZDFQOF9kMlhjTWp4bmd3SGdpRlV2aF9tdFJrcmF6MnJiMS02WENmN3hDRDEtSzlMX1QxdnFnaktuMzE1OS1BVE42SWFSRDhzZnYwWnpu?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-24T19:17:38+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Nordeste para sexta-feira (25)",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVXdTckdNdTZQWkRaZTd6cFIwRF9FT2hFMzRzSEZOWkxjX3E0ZUtMRGtUcjZGQnRTTDBkcXNYa29sZHVjTUhrOWM1SkxxY3p4QXBjMEVlNXVMNGxIVnAySnJITm1CcnZHTTV5TGJtY0pSSkZsWGd3aHNydzg3ZGh0Y0I5WG14dG4yeHk3ekNKdmRWdThtenVROEVFVFM?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-24T19:17:37+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Norte para sexta-feira (25)",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPd05UbDVsbGZMTTZ2M0VQbGQ5M05VekpoZGdrUFB1cDRBN3ZHNTRhczRmMGUzRUgtSGRDQlJTTDRXaG0zNDZsWkNXTHd5ZTl5djdNRG93dmF6MXZPTkRDLUpQT2xrRG9WT0pxOVlGUFd3WnMwX2FqMkpmQl9MRzRKUzdMWmc0ekZ0RDRkaUQwcExpYmZURTI2MQ?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-24T19:17:34+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Sul para sexta-feira (25)",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNmg3NlFqcHRjc3d6ZFNGZjZwY3hEV0daMHprdnd1UUExT0dZSUFHdWstTFBWLXk2aVBTaFFjWHo3dTl5bmE5dlRlM3NaOWVEM0NaQzZYZnJEbjJrbVpGRmRIRndFMy04clRzcVBodUl2ZFVuWklnZVNHVm1NLUZ5U0c4SlNFTm1nMGdFY0o1ZkhUQ01PUXc?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-24T19:17:31+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na Região Metropolitana para sexta-feira (25)",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVWRSNENaREJOb290TGpWTWRRa0lSMndZX2IyZG40dmxIRFBqUE50eGM1TlFyb0t0WUNEUzVMN0IyeTZIa3l3VHVaQVdVQjV3SkdETHlncXRYVDV6NUpYOUdhcUE3Y2l3cVplNVYwUmRqT1RaMlhJVjBWMzNnNDctTFF5QWl5TnVBOElac2MxVHVfcE5DUmN3NEQ4ZUp1djA3a29n?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-24T19:17:30+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do Tempo: Arroio Trinta/SC tem quinta com chuva isolada, máxima 34°C",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN21oa19yME9FZjhSdzZZQTZ4NmFKeGpHT2gtX2tmekZlcWgxZS0xRl95eUtublZ5eXpZWWtuanBCSjVNd2QwNHMxUG5PbExNMERZMUx6aERpWUxXMWk0ZFJVeG4wTFpjVzZJLWZDeC1ZNXZnai1sWklCZHNSMVZDMkxST1o2TkVhZS1lZHZaY1ZxNjZscXo2eDdnVWdYckNBaFU1SU9WUUs1SldDckHSAbMBQVVfeXFMTXNJenMxV1g1enoxNlVYX3c5eTdBYXpndUVpanQxQmQ5MmR1RWlWdjZVYU5OMFdWVWx1XzRIMmZDeHJyZDgyaWR0bHFEZTVncXBFc1E4WUxMMmhHRThfbUF3VTN4dV80dmZVN1NqVGFkQmhDcGhVLUZrQkl4Z2o3bmY2aUxfXzRUWm5FQ2xNUnhYLUVBclpBS1NuUThOQUF3QThwa3ZObnVDUDhYbHRjdGxvSFU?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-24T18:35:42+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo hoje para Vila Maria (RS): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQYzdLVlZtWXg4c1J3WEJWWVg5a21XRnZpUEZEZENETDlDRHFZZm13MG5WZ1V2NGlORllFUENHN2k2cS1PV2RWSVpjNE04MnJtZ1hxNjBlQV95UEFCWG9UREx3dU10VVI0eV96NXNLUEo5dTBaeS1iZDFPTHZ2b3pEWDV0TTlfVHNEYWE1ZDVBY3lWSmhkalByclM4dnpIb3J3RUNsMEtwYUVtR0xFZnlreXAyUDlMOWd5cXZKVG9Ba1BSLUh4WXNtSXpkeUNFVUhjZWRHN3diT2RCb0NjZFVpZnZZa01kRjI0OW12bTdrOGdBckFJOWo0OExheXZhQ09fUVB4azFQczJXTE5VZ1dRS0xYNURPWC1hTXJyZ2lIWEozRGdyNFVER29OU3B0OXJJWWVHVW5aMNIBxgJBVV95cUxQaVVidl9objRnX3NMb0FoQ3U5dHJCNVdYWV8tVlBKMTFvSmFBUFVxM09WSExTMVl0OVkwMG1kMjJNOG5RNldVV05Gb2FMbmVkUUtfOFNQY2pOVGxUZlFtV1E5MHVFWkhremtpd3Fyd2JxMERIclNQc2NxSTdwYWVDQkVwQXZSc0lMZUhabG8xbU11dG55SXdHd0Rlc0NaMVR3Y3JWV2tmQ3poc0QzYzNHU1FGZU9SZkpMUWhGc3BBZ3YzZXNjLTRqcUszUDNPRzFlWXFGQ3FVMURFVTg4U3RmRHJlYmkwakxPQVdFRkpJbEFzRHBZQXIteHpWVDI0VTVxd0thXzN0SzRCZkM5ZlBaZC1sMVUzZHlYVC0zNmxpeUdlcXF5SkJERGVTTmwzbFV4aVZQVW40SmJFcXRTMFlDb1hnV0VLQQ?oc=5",
+   "title": "Previsão do tempo hoje para Valparaíso de Goiás (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQekZtNEpkN1NZOWx4Vnp2ak12TVRQZjQ3ZnVtZ2hrU3EybW1DaTJzaXhrRVRRZlVtN1pxb1QyZzBWZmNIOG8xSE51dng5aGNVaXByNUhkbW1EQlZRdVZiQzFRY3E0bURfblFocXpJNVA2U0tCLWVIY0F1RHlqeXF5cVgwQTlkWklQUVU3UnNRZnZnOXNSQVlYbHVfQ2xsemhVZEczak5EQVVkaEtwVlEzSkZtUG9QWV9OZVBZMVFRODJha2ZJRjBhWk1YR3JxYTU3ZE0xWHhRWEtTem1SaUx0bHRjaW16dHNPZWR2VdIB-wFBVV95cUxPRVJKbHZDV3ltd2RZOTdzeURZelhrd3J6RTlGWjhNWFBpZVJPWmwwNTlBWHJxeHBHazd5OWQ5S0hvNUV5ZnpCcDcxUzBSQjkxQlBfLXRsVHpOQWJVV2F6OVIyWjlPS0E0TFBMQWVleHV0bkNWclEwQ2dvX0NWUkVkZl9DaVpQd0FRbkNuZlBaOXVXUzJGZGNndnA4Y0R4LV9EcTMxcXRHTF9IZEo3ZkRObzZWV0c1Y1ZRUUJxbThETndldXkyVWVRazJCVnlpTTV4NFNrd1M5Z2xhTkdqcjg4ZjE4dnJEYzY3bEVIMXF3UjE0MUp6UTNVbEc2WQ?oc=5",
    "source": "G1",
-   "published": "2026-12-24T17:25:50+00:00",
+   "published": "2026-12-25T05:34:23+00:00",
    "scope": "Brasil"
   },
   {
-   "title": "Previsão do tempo hoje para Paranaguá (PR): Sol com algumas nuvens; não chove",
-   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPVHI5bkx4RVNQTkNja3dRb3h1a1VaeEF6UG5wb2hMcF9wUzFDcFV6R0lfcF93NjBmWWxEYW1mbG1BLTZDM1Y0R0xUWE1jNS1FMnZKQUp6cmQ2SVpURWN2NmZIOWJUM3k4T012QkFzcGd4QWR2d29qcXhVOERoa1lrNU9xOXNmaERZcVNTRC1lR1Yyc2xXVzVtay13d0VXTkRBS21sNkNDTUFjVC00SlI0VXMwVnhlREh5em5SUGdzU3N3THdsZHVWUm9acUNiTTFMMVlrYU5ubjNyTGVuY2tOSGtveHd0SmZtS2JsRmhUcFFKanBHOE1nTnVDbGlHSEd3RmcteWdSdzJrZzM4a1R6dVM5T0YzOW9WZUloN0x3cm96cUZBal9tZlZ30gG4AkFVX3lxTFBxRTBPVE0tbnRrdktqYW42T1hsR0RIa2xoWmtMLW5VMjl2alNmLTVsUXFaZzF3OVV0c25lakhqRlhqZnhIUV9LeFhONjVoMVZ3XzIybkptZ0tXWkpOOWxVd1pNNWpfZzByMy04UHFJbzFyMXR1R3kwWm1rNUJ0aUNhd0x4WEd1OHVBS2RVbUcydVhmdXJLQ3hrNWpOQnN3R19lbDNlTDJ4SjdYTVp0engzTE5KaEZ6STdkZnp1UWNEVnlIYlhZWko1QlhIRlhJNmgyeXUtc0ZCREQ4MUN1N2xkTXdPX2J2bEg2X2FQRk5HM1N6a1pfejlXTzV3SUlZSlNyYThaWGVGRG83SXhETXFjSXpNT084Z2JSTGRjSHQ1dkxJNUZEbGVrOV9WQkJxM3JPalFQZ2dOYw?oc=5",
+   "title": "Previsão do tempo hoje para Uirapuru (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxON2pTMXUxbjlrOHlNalN2MGhPazlfcmp2UzF5Qmdsa2x1YXkwbTNMczhYeFFPMVZGLXMwSE5QOFpyRmEyT1NPT0xyVHpZMU55cHNmbm1SdEhHRGFRUExSbVktYWVFRTJjSnZjTUNwV25SY00zTDVBT0JOSnVuWkdkNkpLQjVKZUlPdHhVSGRSVnVwQ0NhdzhwSmtDS0xETUI4TFFseElhcWdaVEZlSTB1MzBPdUFNT091R3k1LXhhb2dYNWJOMzVfcjFQa25kT2xJM3l2NEYxdWJtdEZzeUVPeDZfUUQxUTc1ajVvblVDeVIwTEd3LTF0VnF1Z25IVWVZUjk1QVJrUGZGX3BFS3RjZE1SaG0teWhPeTBRWXAwbGFyQkNy0gGzAkFVX3lxTE1Nd09TaWV6WVpaRlVSZE1wdl80YXUwZlgtQzRYSGtYenVGV0JIREpMclZ6ZFBlNk9aMHdMOE1sM0VDeGlwc2pEbWhueEhHRlRnaTBEVFZSVEZVVXhCbDZLUUt5M0tMLTd4ekFTd3RsRWpWcjN4cXlRM2p5S1NKdnlUNmlGOUpWSGVkamlfVXNRWVUzdFdtdHc2R3V1Y1J5RFVsZGJXcklWTHg2RG44MWZXRkVEdks0ZzdLZThXaUZIeGs0VXk1ZGN6bGMxbGYzbWJubGR2QndVcGllSUU5NlpNMkdPMkVmY054d21aTXMxWVRWRnFQNmN6OVd2UUtqN2V6N2g1cVE1YVJPVU1kRnVXdDAwWDhEQW9WY2FIMUljdHd4cmNTQjU5bVVFZzFnSDJDNlk?oc=5",
    "source": "G1",
-   "published": "2026-12-24T17:10:35+00:00",
+   "published": "2026-12-25T05:34:23+00:00",
    "scope": "Brasil"
   },
   {
-   "title": "Previsão do tempo hoje para Volta Redonda (RJ): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
-   "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNU3dLb2dpQkpnZG05OGxuMExXMThHS1Y2R2VmbHluS18yUHFMZDFHa3hQRXNOQUcxV2l5anBZWlRrVmhZRVFGSWcydk9uT2trQ3I2RzBDOUk3TGpmZ0R1TmdLTlJNMEY4cTVPQ1FVS0tIbHpjTmE3QllqMlZuMUhUVUYwVkxWZS1wbFdHQWVfWmozWUxROEl0ZGVuclg0YlRYMlVWUGcxUHdDTWV2NF9td3JSOFVvVFBLTDJaalRaSXFpbXFKS2xVdUVLU09zM3NwRG96WFhlamtwZGJsZHNfYV9QY1diMGh0SGxaNW0yNHduS055WkpyTG1fZDhnaHJzMTJZSTl4d2ZkQ3g4NFRmZFo5ZGhkLXN4UW5CXzRTSVhmaWpiVVlXU1VBdlBjOEZEaWfSAcACQVVfeXFMTzVTR0R5YWFGN2NwTi1jT203YzdLSXN5dDZKNFpTaGZxaG1GZFZpWjIxVnNyVWp6eTBCUGhlc3lJdDQ4U25weXNMQlB4MGZTaXZFckVxS1VNS0JKQkpua2NBZTRCY2NaMjhZRHVTanJKaWF6SlhsU0hPRVp2WHJVSDEyQnlEVmM4bmdjQWl1b1luem14di11UDRSdjJHbWFzVjR1Z09fZk1HZ1BEYkdJWHFLV1NNU3M0amhhLVlPb2lQYlZlQk5ud1JiSndGOHNBU0xrZHI1RUtnMjJSRmRQQVVWalVxcTkxQXFiUE9iUEg2R1c1aFhjX2RBMVVCZWZPV2pLeTVGNWFSS0cyVEpURlA5VlYzZmFpclZweDMtMkJTTE44aGpxZ2F5RzBiMjFHSTFzOTRuR3E1S2wzSjU5MWM?oc=5",
+   "title": "Previsão do tempo hoje para Uruaçu (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNdlFodzRiYWJ6Q0t4Z2xIOHF5YkpTaVdTV1pyTWlmcFZYZzd4ZWdmTENYRTBxN3l2cGlRbHlLV2VEQmthaVlxRHpoTGJrTkFwd194eVFUWG5NWEhPU2RHWkpoREpyQnFYYzJ4NzgyM1JDTmROVzFpcWpzUWZQOEV1VVptQ0FxRWI4ZlAxSGdZMFZWa2FwRFVZeVA2dEJwT1lEMnF1WE16Sms4VVRzbTRZM3BQTjYzSEkyXzc0MWstbXRJQ2hiRzh5SFpwTXZQOFd6SnZKLWN3bTJqRnU4TG9sSko1cnRZYno2QkgyY1paaU1TdDVYM3h1LXBpS2wtTUxZY3E5anVJSkFWcERacFpWLTNldlgyOUkta1BNWFBHNWRZQdIBsAJBVV95cUxNci13cHBMNkVpVks2NVctWjN1QkFQd0JCdktub2JYZWxnVTczNXVMbzJETjB5c0NtblJpRUFSek41dHNVdjBMX3huRzZnLUt2YjMyNjkyTGdUbVFULTNWd05BMkVLTWlOcG82cmJybzk4eWxJODhsRUs1bjNCV3lQb011NUJEQWItNG1ibmU2TmtDclFZM2YzREYxMGRlUGR4T09iMDBIV2NPSk9fbTVLc1JaX3ZiVjRIZjNINHZ1SG1Dam1Bb3dWS3RwTFhpY19IRXF6OFpMRW5CODd3R2x2dGRXN2VaQjU1eFM4SS1zczVXRXdyY2R5cGtHTmEtSGRjc0JrdEtnLVppbllaU0xaXzk4bzZMd2ZmQUFkUm1wZThrbi1GNnl0Sk16WWlIQXlw?oc=5",
    "source": "G1",
-   "published": "2026-12-24T16:55:40+00:00",
+   "published": "2026-12-25T05:34:22+00:00",
    "scope": "Brasil"
   },
   {
-   "title": "Previsão do tempo hoje para Matias Barbosa (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZVVhYll3bXRpM2wycVNaZ1RnZmZtRTZXTF9kY1ZtUmtHcTNrYkdEdVo4aWoxQmVUbUlvM01TR29tVmF2UW1IdlFkODlkb1BVZnJMU1c2M05PV3ZSRjA1TEl3NmxVUjNvNDVJUlgtVDZROHk3VEs2WVR6MUZZMmVVdXZXVGRIc0cybFJtTno2WGd1eWhtWnY3TEtBYlRHX1VuUmhYN2JGNFY1a3U3bEx3U21vb29mak1IbWRBWWN6X1JiUkZNcjRBNnF5ZEVkYURINWltRHE0TVF0R3NPcWpxc3FkTnRLaVljMDNSVldMd1cxb0VUbTFha1paYnlBd9IB_gFBVV95cUxNZVVhYll3bXRpM2wycVNaZ1RnZmZtRTZXTF9kY1ZtUmtHcTNrYkdEdVo4aWoxQmVUbUlvM01TR29tVmF2UW1IdlFkODlkb1BVZnJMU1c2M05PV3ZSRjA1TEl3NmxVUjNvNDVJUlgtVDZROHk3VEs2WVR6MUZZMmVVdXZXVGRIc0cybFJtTno2WGd1eWhtWnY3TEtBYlRHX1VuUmhYN2JGNFY1a3U3bEx3U21vb29mak1IbWRBWWN6X1JiUkZNcjRBNnF5ZEVkYURINWltRHE0TVF0R3NPcWpxc3FkTnRLaVljMDNSVldMd1cxb0VUbTFha1paYnlBdw?oc=5",
+   "title": "Previsão do tempo hoje para Brasília (DF): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQM2Rzd04xUG1NaWo0cEZJOTcyUUxNcmlzUHFDTTR4Rm04NHhHZGdzdEN0bjYwZ3J3akliNlg1VXlpZV9FQXhjQWtyMXZyc1FPT0MxZWp6Wno3Q2ZiaW51VzlvLWRZLWFwTWE1OUI0R1lPNXFSYkpDcHIycFNpSDlHTTVWMmlDN2pVSkJ4VVY1aU1ZZVYxSUlhM1h1N3I5OU1BMmJqOHNGbDI1Vzl0RmhCTlI4X2N5cTl4MGphZnFPOHZ2Vi1LRnY2MUZmVGxEbnY3M25NR1J1bmV3dkpwQkJpZW5vQ2VWZkwxcHhMN9IB-wFBVV95cUxOZ2JCcDN4M05LMUg2MEpNZk5abnpBU2ltUS1XZ0pYZG43WTRUc3ExX3BxVDdWYzkxMm1OaGJHX0pDRXA2LVZySlhJMlN4Z3d4VXhhbVlVS0RfMWh6SFpzd3p4YVl2XzJwN3FoRFNvS3dnNFpxYzh2UkRUOS1OcVRBVDRTbWZobjVrclF1QU5PeDZqakpjOFJrdEx5MU5DdFhyYUVIVnBEa3ZlYURlMDE3UFd4TUpndl81TkZrX0h5Yi1KTU43YVQxN2ZMNnVoTWV1dXc3bDhQcVpsQmt5VFFSdkRQcmhnUTM4cVNrMl9fQ2hKSGwxWkExV2tLZw?oc=5",
    "source": "G1",
-   "published": "2026-12-24T16:46:21+00:00",
+   "published": "2026-12-25T05:34:18+00:00",
    "scope": "Brasil"
   },
   {
-   "title": "The Denver Gazette weather forecast for Christmas Day",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWUV3aDdlYVF6V0djOUxJb0hZY1I3Q0dIc0RVMnJjcU5ad2RqM1hBUjdfSkVBc0NSdjZmZnUxUlZwLUxydHc4TWhwem9neDNRYWFYNjVYRW56TmNyWjJkYTI0RXZEYklEVzN1U2txeTdsXzJLU3NCandxYURta1hFZU1hcnpqREZ3WGtMbVllQUZjSFliNkRZLXVya3p0eVg3LXFmdHBqSQ?oc=5",
-   "source": "9News",
-   "published": "2026-12-25T00:51:00+00:00",
+   "title": "Previsão do tempo hoje para Vila Propício (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQTmZjdmF3RlZHa2V1cFdKdVEtZzN1VEZIaVhza256Z3RnakRmUEtUZjIxb3ZqcEZiQVlmMnFLdEhOMFh0SUNncUFBQjB5MkRYT08yRmFnMDA5VDY1ajZEWHYzTnRZNnlzTHM3a3JDeW9ReHc3eGFfQkZaVFkyTXNLb25pYTVHQ2dYSXROSEh1MkZVMG5vOHllbC0zNzNiRElYd2VSN2h6QmpQVC02WlBXQVpYUENtRG9EUEE4dkxBQ0hDby1Hd3dvcklkbnZuN01BTUFEaGVIX0dPY0dSMzV4WkQ1NVLSAfMBQVVfeXFMTXdhbElhTmU4TzZpLXJlQ0RmQzNSMjN5Ml9wY0otS2tNWVdpWVV0UTRJeHpwR0xST1g2MHV5WXpUWVRGdXJjQk92NzhOQ29ScEdvYzhaSktTTXZaVk1xTmREaFE2R1QxSlJQLW53WlFsRFpZdlVENzZzYVNoS2daVXNNbFJTdHYtakJCd2xoMThnM3d2N3NRZm9jODJzRDRsNjBHajAwSmNJdzRaMkJUQ0phTmF0OWNDcXB2M1FZTEREQVdqbkRrU21wakFYRmFOeEU0ZXBfZlREQkZBTkhxWDZlZVhVN3NKekpZS1VRM0d1Vm9r?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:17+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Silvânia (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT1ctQWVIeDdPa25od1B6LTBBYnVZbUtjTXZoY0t3OTJ3QU1PVjRDVUszZUpGdloyOGlIcHV5aVpTV3RJbi05LXRMelFGOU9jd3pVS3lQLWVQT2xaaVFTQlNnQktwcTFrWTNPWkFVUFY2TnFkcTBhYk56bUliN2VjNnZEbEtRVXBwQktYZmd6YVNmQWRPbzFHaGJSMnV0d1psbV8tYXZiTk1vR0ZvT1hUbHdKYUVMd1dvbVRnUmZOOGNydW5SLVhrWDVjdVFXVHp1WHAxaW1iWGtZcmR2S3fSAewBQVVfeXFMT0JxYjN3Tmo2NDBQN1F3Q3pEWkVlNDFfQmdYZ0FKdC1LZURIUjJjSlQyUGJ3emhURXZPV3k3SGhIT0NrcjNuOWJ3M29IUDg1czFDV19UeHQ3aUdpME9Ya3dmOXdhbDVZb214elRRZ291UGZhd2NqUERvb3dSZnU5emdmZ0hsaEx6OWJzb0ZXYmtlUEJ6cFVKMS04NjFJUEpDRkdfZXBYbGJFMTU0YmUyaThBUENxU1RFbEoyb3dZdXNmeEV6Z3RmU0RTSnZaNHQxY2dqdXhncmJuRWo2bEZoblQteXBGc2h5SlZLQzE?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:17+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Turvânia (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONFludXRQdlBXTTY1bWZTaktMMXB4X2t5QmZtU3hhY29NYVVLcHZ2ZXRzNGtTV1JQSDJUYUdNaXppVkZzMkNRZ0Q2X01CTFM5WHRVMTFBbFhQNkl0UHZNRzhKQ0dOQmxiVjNZcDl4QTJ1Vmo4Nmh4aGlyWTg1UGFlTGtRNTctdDlKVlpXMTdTTGF1MEZuMkJOTGtMZnMzM09tc1RjQ2VaT2xuM2hyYTRQZzhGTEx6LWFaeHlZS3kydWtxOHFHdkFtLTBMTkRBRnAtbURGcVFOaFpXQkpxV3fSAewBQVVfeXFMT1l4RnFEVEVxZHgwa1NPMTc1Z2d2QXptZkh3R2lmaEZMdVhPUDJWNVBXTThxT19abTFqdFhFNUdRRXRaR1ZDeTc4bVdWNVpEUFNQVUFUcjhVODNlWVhLYThhcEp6SGRyWUpxOVBlSW85bDBLZG5BWGthcVNpVEx0ZWN0NFczeVNlUVlCNGgzZzNBOHUwZldKd2F6SE1lakxIaVBFWnBlaHFnZmY5NmhhUDhVbW9reHRMNGthM3pQTmpUa1lZbVh3c3E5Y0ktMWlpNE1RbnJYUnZSSnB4OVZXM1ZkOWxUamR0OUI5ZlM?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:16+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Urutaí (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcnRFMUVXdWxDWHg0MUxqNGxWaEpBbEx1RmdLX1ZWeHVGUVN5ajNxWDhRYTFSbnMxQnlZOXNFXzVGZ0VQTkRXb0dhejZGQVdXNFZ6QWFoRGpxRmVnakkxSXZPSXprVFh3ckFMclZOVDBCYmhVOUE3YzdsdmJMaUJhWHNwbldsZ0tTNk1ieTRvckVUVjNmVnV5dEM3OWIxLXpTOVFpdF80ODZXTnpuNWFqeW5QejNHOFAxaGFJS3RZeEVSbVBQSWNYYXBNdGhoNEZCU2ZrR1ZoR25CNm_SAeoBQVVfeXFMTkZ6NUxCRktfTVpERmJpUk1ZaER2RTBBZEUzTktfdWhyUmZ2eW85S1NTTU1KWEMyUG9jUTFERkdFREtKeWtlaTRRYU5ZNjlJX2ZaYUZmVmRZNXVFMGl4a054UDFQd0pWMGZKZkN4VHM5bUZkZW96Z1p4TkVxczBiVEd5VS1NcmQ1VGFxQmVSNXd5ZzgxY2RCS3lmMUJ6WXZTX3RKVVA3VU1lbDlVcHExeGpfdW1TcWFrNGFZWklCN2ZUTEJzOWtLSVd5NU5EWlFJaXVvVlZCYlZaajZBQk9qMzdmRWlqRlVSTnpB?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:16+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para São Miguel do Passa Quatro (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNU2JSSGxiYThCbnJMUXVOTXpIMTd3anlvRU1hbkNBdEZ6R2RMbGNaRWxEN0Zuak9IVDZCTkhyMzZ0LWFETFJyZnphODY2TnlsVW9wRFlBa0Ewd20ySUdyU0FfdTJEM1JMVGhPMnk5R1NSN1I2YXJKVWhGQ2otMVh6SGNUVG9HdUduaWNBNzFBUW1XR3dJYk04dHpxaExzVUZZLWpIQ2sxTThtZVRiR2Z3T0FQQmozODBUQ0xCNFNYS2tyRzE2TktUQkdUUTdzM1BleEFuc1lLZ3JLVlltbFNXZVR2b1k0V0RCMjJCcG1UeEZrNFJndWfSAYQCQVVfeXFMTVJya3VDeTkzdnI2WDNOaVZTM2YzMzEzcV9HN29lODBHSVdGdkV4U3lyVW5aVFUwbHNEQ094M0MxV3FwbVphNHk1RmV4YzJJblpNVjNjNkxzVjA3MWI1U0hwTDFidk5hdG93WDhOSXExdVZsRUdiY1U4VzREX0w0ZlVyNkgyR2VLd0lpeS1kZlVBSmhFMTB1S1dLLU5mS09aVDRaLXpmZTdKUTlMTEZ6a0JhR1FjSE1Pa1dqM1FtZGltYlJZTlVjR0JBajloa3RQNnQ2UFFpRzVGM2pFMTU5dWFGRExBcDhzRW1kNU1qTzFKY2ZmNTFBUVhvMUMwT1NsS2lPTlQ?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:16+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Santa Isabel (GO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNdGZPWV96MVhFMnJQdmo5aVliNEd0eGNNRHZFOXNaY1N3OHhQU2FjdWtsYjM4dG5GSTZHLTFXTUE3MFpSREp2VDVTTnZHUTlyeEYzT1BuSXFpRjRybnpCM2FnS1hyQm9NdmhlUWJaX05uN19adlk5MUo3Z3RvNFU5Q3o4azRDa3F6Z0VpTjdweGJkdDAzMTN6cDJGSmxMMlpsc0tUR3NSVTdKYmI3U1c5ZWtkYTYweUpMOGZ6Q1IwRFM3UTFIekZkakZFU25qNmtBdjFqQWZKZ2xqbWZPZTJHeTkxcHZ5N2pxMzJXVEtOWHdCR0hHQXktam5iSmdQSjh0eUswSE5oLXkwYWNOcXdHemFxNlkzT1AtNHBN0gGqAkFVX3lxTE1lUWp3X1pqSERJTXlaN3g3bk94REozRWhLbFkxQS13TzRDQW04OXFWcDVZYnpmZ29kaFBPb3R4UnJ6U040OFZ5SUQ2ejczM3luS1FiOHhDeDBtNTJ1MkphMzQ4RVVHanJFNUxRT2tlb2t6Q0o0WXBWNXJYM0lha2pCTXBETVZzbHNyUi1qc0x4Wm5tQlhwd2dodkdqM19QakR0a0M2ZllmVk52VjRjeUw5cVJFRXZkSlJaU0RJUlZIRDF1MTlsVXJZa3dFNHZESzBnTVV1M2tyLXdoTGQ1RUxsNE9PTlU5czdac0hGMVRkSW5Pd0cyZTZUdTZNMnBMR2FWM1FqUXU3YzFMTGQ2aVo1ZkwxQUhaZVpnWFRNSldCdXA5NDRmdExEcXc?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:09+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Vila Boa (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZlNJR3d1aUs1UVpVSFdUaHJkM0ZrUFNjWVg1c2phWmJpaVVqbDdmSzFlLURadzUxTXZMQm9iSlZRMnQ0ZERSOW9KdnhHYlNaVzNVYkpDcDNQeFZrRjNWTDVUWlhka2czNWJXcTdWeTRaTThtME43VW5RejJUWU9wOVFPZDlCclJ2aUVuY0JGZjc2VUYyN216a1VLMGZnODFDemJheUJuOFRaeHVud3JYQjVpLVZSLVFBMFhUSkd4ZElXMXBLdkVmRzNhazNKOEZGbmJhcWNGUmtjeTdPR3fSAewBQVVfeXFMUE80SzhvNmFZQ2JJZXpWcUFoRk1lSWkydUJzT1I0QnFlWnIxZGF5V1VYSHRWemdyOUFoRHJQbjE1Y2pSaTlLLUYxc0JrOXY5b1pneHNyUkxGSDVjeGlES21VSkVISGcta3U0dWtMblp5Z29WRDRnSEpIREdaTzdUb0hhSjRvSk90SnJzWjBtX3hkUzVxSzdxWVgtOHpyb2FJNDFHZU1RUW44b1FPVnRod2RPdWNOQnRJOUMtcGpnQjZXb2xja3ZSMHhPRnVRYnlWRjV1REpHSDlqMXRPUlR0aWdZWXZWT0FjZGJTUUI?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:07+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Vianópolis (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOHpiNjBiOTBlUHlia3RWQnI3bEI2TkJBNTNQd1JvUkRTeXh6RVU0UEVJQlpHYWtoN0hNUXA3OFN1dmxFUWsyQVZReHdtdFdEU1RNNjBKUVlaaUhzZmpLQkg1MUZnVFZFVW9XblV5MWh2YVZZUHVZS2psSmlxdFlCNzFMUjNDdmRPNVdRcnhGSEFMTzFnSWY0NDZJaVBnTUpZOUJTMmZoOGEyVG5RU0dsNFZHN2hCT01Ec21lU1I2NzlOanhlWi11Z3p1S0REY05OUzZXSkJ3TW13T3pDUFBpTdIB7wFBVV95cUxPNFNXdTVxNThIejRDaGpieFRKNUZ4WTZaNjNTU1JJS2ZzcS1YUERxdnZyU1NNR3g0RUlwcUZxeHk4Ym8wZ0lJemh1NlBqTzJlcWhFUzNfMTUtblZQZ3gwS1RvUVh2Q25PTG5pV05nU1hNcWtqbEIzaTNkcFE5MlhRelpjWW9DWm01YjJ5NVExS3psWDBRWlZGSVJVbFNaTGNwRncyYUlEazlXODFLU212azQ2YVZXcFJXVUthdTI3UkFOcl9QQy1WQmp6dFJzYVZLN29sdVNSLVdpeW9pOHRWc3BhR2cycW1YTlBkaFQ2Yw?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:34:05+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Teresina de Goiás (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPUnRiTUswYW90R092OGNqYnp3VkdHc3JlQlpIQWJmcS1SU0c0UWlkWHlHMnA2bzRtbmFYckNFZmlrSHJfRFk3YXpjaWpXWFdvZTc1bnBMY19aVUhVdDFtcU94T0RNYU5ucjBvUVdpV0NIa0VBMzlzalhMUTZqNF9PV1RSekQwckxibjRBcGpFOEFvR1pCcGxwTHpGRGtjX1NTcFlPdmhlUktLX3ppWlF1WWVQYm4xNm5SYmZpRkc2NFBscXgxdW1oN2dJSEt1eGZFbHQwczVvTnBGMEFvRk5BZXlDVEhWbFNoY1owVDhuT3RIQW1QS1BnU1gwWkg4OVFjYnBXYmE5WFM2YzE4aEpDbjJZVHhkc0ZMT3R6bjlpcE9BN1VFcUp0RnlWXzl3UHh60gG_AkFVX3lxTE4tTm5GWnF5azVSXzlhblVhZkhGb01Xeld5STg2ZUJOQlNHR1lBRXFsQWs1X2RkRW5oVzR0T0k4QWFmbTM0bUF5ZDhPNGd4cGxBVFF5Z1ZXbWRfTzZOMHhCUmlLNENDMmRpVlZ1T0NpM1g0M1VYTGZrWjBxWmlISlhFWkNSTGhJcmtQbDQxOE96NEM4Wjdtd3dpR3o0WHQ3WnJKVXM3SFMwbWNZb08xXzg3X21pd2tyTUFzV0tiZVdlUW5Jdm91bmRSTUpVS3R4empGaWlrdG1tMU1Hbno1c3BiaXNCcE13UDFVMTFYcmh0UEhjekdpS1FaaHp3R1FEellpVnE4NkQ2ZTdUS3RvSm12Rk11cFFtTi1xVldtUllhRmwtNzBVWTRTVkxicTRRa0ZTSW5NMFRDYmNYYmFvN0E?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:56+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Simolândia (GO): Muitas nuvens o dia todo, com aberturas de sol",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNSTJzNG1NUVFwckxzVW5hZzlYWlp6Mmwxalo5UUVwQ0c4bk1hZ1I1VEFMeWtlemVnQmRnbXdQTnVoa1NsaVloWUFBOTZycFA4SFZHZms5RVdHUXdqdkZldFRzMDBMUW9tbl9sd0lnMVY4QTFEOFc1bnpFQlFaQlRzeXVaYzFEOFRnSHI3eVpVWnNVT2toT3dEbWVaZXg2SmF2TWw3bEREdEtWVWtfSl9BZVBDeTdXR2YtUlVCNFNBZ2UyRlBjM1RhUVE0VVl5MDhfWXl2N2piZTNpa1dVMzA0Q3duNEhPMWRxWmE1UTJ5ZTNSUdIBgAJBVV95cUxPbEt2VkhuN012YTlhUlJ0a3NfYTEwUlVVMEJwaUJkNDg5bU1SRWVrX1hGeFNrMFhUUmIxdWl4SXZZYmFiYkdkMUw1aUlHSWlUOEM2Z2dELXdfMENsZmFaa1VEbVVjVENtRFV6eFpoR2h4c2RGUWhnakZ6Z1htUzhZT2RYNmxHWk9IQUJPVXBJcWJ1MDRiQzhoQWZIWklJZTk4bHQtRXAxRjA2M091RlkzN3BUR3pzZ0dsQkxodW1SdlVtMjdKT3FqLTAzYlRBLTFWaWlrY1k3ZnVQMWo0clUyejNxV1VLYk4yRU05MlV6ZlNzbUVwakMtRTNIQTJjc3Zl?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:55+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para São Francisco de Goiás (GO): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
+   "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOMlg2WlZpWUc3UzRzNTlYM25VNENVRU50R2FZY3Fid1ZPcjZSSE5tRmExcFBLTGlvZmIxeWxYNHhEdk51RDVESUlJQ2ZteEtLMFNSZ1psSHNFRVltZ2p2c01lYkdicUdudVE5OE9zVk9jM0ZjTlJ1ZmljSUFudzRILWZpdzFOMzVtZDJmU3lFQnpSajFxOFEwRFNSU2c1MjU5U1IxZDlKcVc1T3dZenNhS05ycktRaDVXTXY5Qm9kU0ZfWmYwRzg2QjhvTHUzV25PYUhoSG1QM2lKdVR3MW84S09yeWNFeE9iZkVLbHFjWW9UcFd6SVA2RFlmVTYzZDE4Z1VPTkJRcFk1VTREY2JxMjQzMG1DUUhmakFzaWlHUzhoQ1lFWHRFWGJxX3dlUXpGZVYzc1RjaUotQdIByAJBVV95cUxPQV9BNHcxQWhZYmRuRVpGT3RVWXJZV2JiZ3Y5RHRhMlRXYWNzbUF5T2Y5NW11Yno1SThmM01UWWZLQUg2THllVnVwdGZwcmpBUm9QdnVrb0xHYmNCMmZuYjJreGZlRFljOFkzeVB5NXNoMEpyTDN6QXdaUWRWampBazU3UmNCTDBHZWJxcEhldzBaWWNXV21UbkI5VThnMkVXT25saUdBVnFUYlc2d2pULWNKd0lBc3FySHpneGpudnFTRExHQ0t1OEhJUDhBUmUyVTd1bndDVUR4QnJBOWwxYUdCN3REbGYyMHY4T1dqT2oybXYwSEhkT3BBaWdaaEhTX3JIUENzVkxpR0xmd2tKVTdiRTNiLTZaaUJzZmU5SlBQcC0xSFZkWS1OSE1Sa21ZNnVLeWpOaVhlQnNpSDlMUlVtNVYxRE5f?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:52+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Pontalina (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPcE5CY05XMmxRNkQtaVM5MkJBV0hOYTlJYnJCa1F4MkpqSDRwU1prTVVJODZMOE5tYXB2ZVZUZnZVOVVJbGt3bHdscUZDNWlKR3I3QmpydUpERWRBajZoMy1HQjR5cktzd1YwU3B4dTFRNVo1SmdmMFBXemU4N2VpdmJWeVdzYUk2V2ROa2xpN0Zzd1huZ0NxOFZpY0R2LTZxR0ZrZ3V0UDBiMFhyQ0NvOUotNDQzTUd5VFhuTnpIdHg4cnJEVDBVc2FIVWh1QzFqRnpZSF9VRHJkM3MwVHhj0gHuAUFVX3lxTE43UDlKdzhxX0VxWlhRYzVIM1I4R1VOZXNyX1FnRDFZY20wM2Z4MmFPMnBWWFh0QXNfdWdZWF9MUWk3Q2dxNktDamxSNnhGbUcxc1FiME1OQVFYSlp4LVhHeGVUVGVZWXRLV2RVVHpwZldFYnlUWWJUM2xfNnQ1cUFVcFhWVElad0RxaENBSGlTR0E4d2NRV3dmNm5LeFE4SHo4SUtVSXlCVklpQ01zcmFXc05wWExWNkFVakZEcW9hMGxwdU9VY04wWmJPV05RTkdfWHAtOWRpNEJiUWpWaVlSNnpLVDBEZmdSLXNScHc?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:39+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Palmeiras de Goiás (GO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOWlpCS000MEVnVmtVOUlFenlLaENEcjdhV28xaUV0b2M1QVpYQkQ5Uzc5ZUk5eDRaaWFSN2RNbFhvVTVEMlpSUFlBV0lQOXBITldxclo4Q09fWEhMN0xNWjBqUlVrRE5iU2t6OGNDcWI5TFBPRU43Wl95UENhSmljNnVreXh2R1MwTE9QbmdyZjhBVDI0akJXV1ZzMVlJbkxQd3l0ZXhqbTZYbVFrNVBiME5WRVJpRDYzaERaZlNDb214R0JXamo1MWQ4OTlKSkNqZmFYZUtIQ2lsSlAyNXNlQ21yTFBQNXdJZklINUl3UUJKWFN1c2trMk03QVlGUk03MnRoNGZRWGZCck00cWprQWFMSThtdzNfdzY1MHliMjg4U1HSAbICQVVfeXFMT3gzbW9HR01yMlZTWmRXMFFPR1M2Z3dKbGhMQzVBcjBBTDU5bXB3MVJRajIwVlRRWkM5NWdWd0tOUXo5TjZCZ3ZTV1I0OUM3XzRJUEt0WE5NTkRvV2VLaF9pNHc2bWZkRm5aMEM2QV95d0tKanpCanctZVNiY0NpNG0ydHhkMTJIZUxwd0xFRTlHQWRLajhER0dyMXRjRFpydXhqSy1QVklodWpVdVJlM09wY1E4Q1lvQWc5VllPbDFxSkxiaFdIZkxYc055eGJybm5LcS1wT3h1a09iZnRhY3FXRnFhZ1gxWWNEVUx1WWMxZmtxb2pkTkZDelRsYVVYVERVb3VqVl9Db2REcldzdU5sSkdZcFVUWnQ0TGZUcjQtWDBCUy04SnVsZFV5LXZGbXR3?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:16+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Portelândia (GO): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcG11My1tWURBeV9PSUppb25XN2RqWk9hQ0FKbFZmeE1xbjA5NDVfWU5NNkZVX1VLNUstNnJCdl92di12MXBHRDVOU2VkZzdka2h1SVlTRHFfS2RMTXFPd3FhNkVuLWx4V09ya2UwR2E5Z082c2dtUmhURXFRdkxoVmdUOXhWaGc5QVFmTERMMnduV0xybkhXSkFkZW5JVjE3UHdqZ1o2SmtmVnRQbGs3ejR6SVN6VlFwOUo0SkFKeTQtdGNvTmJfaUxjcXBSNC1vMTNzMjFncm1NMHZtaExnRVdaWndRTVJCeU84RW5sUVBvVWsyZEo3cTdlLS1GR2Vac29mQkxzQmPSAZcCQVVfeXFMTVl6NTU5a2hJdG9HY0tobjZHeVRKaWszX0lCOFlCQ2NQdFowUEx0WktnbGg3SHl5N3EtR2I3bVFmT0J4cWstUHI0bm9IeWZNWmJvdWpBVHpMSmZfcU14NWZVOUt5bktYclVOSDJ0VXJGb0pXVUZWMVM3LURsbE5wV1lKNzVHN2RobmNDenIyaWkwVmt2SVR5VjJVdHhDbTVJcGxCVkI3dnRES1dvZVc5WV82eXlUMk5fWm5wUUJBSHR3VlFqYndIOGFIQkhsOUp5UzdtbjlvQ08wSEtqY1FFemt1TEtpMjZXbWNKV05PX3ZVdExyc1d3aTBJYnNpM0M5X0RUQVM2eDhZQlowbkZyRzFQTmtDS0hr?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:16+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Piranhas (GO): Sol com algumas nuvens; não chove",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNalhFRG5tcFpYR3d1dVQxeEpZd2NmNmtpdWs5ODRlZTJ2VzBwM0RyRTdpUGdMWFZ1ZFg1enZYdXZ3VjNaUnpJUTRxZUdRX2t2cEFXYkM3MXJVelJhUFRHVm91QzNnOFM5MUlhdUJla3BsWVZya19ORnJyOUlPaHRvYlg2LXFYUVV5Qko4OVNPTHBURVpGUmlhbG44bTl0ZDlIaFhmckkxaE4yRHFDam8teWtueGtjdXo3aVNEblA2Q3hybUo5NFVYdzhOQk11ZFczaUpSMkRsaDUxSXpfa0HSAewBQVVfeXFMUGZvTXFNeEJxYUlhRTB3U3RoV2tYa2d5UUJVNU5INmh3TmF1Uzg4R2dTWGZ4ajNiZVJ2VFBmN05RUi1xTW5udWdIUk1meXpfR3ZrTnl1djVXb2xkbG16eEVraFpwRDVKR0prbm9XYTBVSXJDczV2VElqTmxOLXNOeVFvU2haUU5jWDF5d1p6UWFCNnAxWUhTWU9La29mR0NyQ3NMeEhxa1VQWVQxVEtkUjNPbjFSY3g4TVVBbVJmYlo4ZC1XZDk3R0xUYmctT1FpbGtyMGlDVGJiSFR6Vm9OLUY3WjdBcVllZXR1WGk?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:16+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Novo Brasil (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPMzhfckVBdmp2RjA4cFZTaHlYUkVybktKb0FYMnVjN2FGQ2REU1NnQmxEaDFGVllqRjJ3VGtZdDZHbG53U1hKbDJBb2tzaEhwMkozSkJSWmRqa3dWSnd6Q0ljSU1KMEhteXBCRHB2UDVpX0IxMkllNmg0djhtUzl3RjZfdWtLbkR5T0c2NFNvVlBXckYyajlKbVhDRl9sOHoxbWxxelBTMzhNOXBYWU8wbUI5aWY4TEU4Y3hKdXlHVEdhR2g4bUZjMGR2eWFoT293UlNGS1J0OHctTTdjVjVqTzJQSkV6XzFNcDVNNV9uMkF1V1I3WU1Xa29SZXBRSk5XNEwxMU1zZWRfUjF6dHZHdjBpakR5T3NPWUJ3cENidHFlc29sRmk3LdIBtwJBVV95cUxNSWJyQTlGN1FpaUF3S0M1SHhsNDVjU0RpcU1LNmZNRjdBek5LS0JvVkZEdHkxVkphdHoycjBWSHZiQ3Z2OVYxU3Azd2U2bGhfNExYVWcySnlUSXdlRFVMVF90MXl4QnJWb2FfLWQ1MlFtQmlGUjlENXN2TXAtMXcxN1R4T08wOS1yWlFWV2hLWEk2RG1ma2hSd1k4TEFyUm8xdFJOQXJvYUd3NmJYRWpPam1Id19TdVdPd2puaHkybklmTURTSEVUX2N2bnlFU2xzTGdCVGtobUxWYkVrMVNSMXlPVW1VZGRzNEFnWG05U04wd1JVRGZFd3JSSGszSHVyTzV2X2hrbEdxcEtldVJTT0ZFWnczemtiU2VmWjlsRGFrZ0NmcXlGRUhwQmJQYTZScWRyWnoxMA?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:08+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Palestina de Goiás (GO): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNdU80OVBqVkxpLUJZY2RaVVlIaEJURC1zZVB5RXFvZFAwMk5zLUhjLTh4NGNLMjV0UEpnb2d4QU5kUk02bjE2Uk9icGFILVRzNy1wbG4wel9faVNFMHJ5a0Y2TURXeVNGUHd3UFM5MUxqQUtESmJZVTEtUGdDc3otSFNweGFTVVA0UnBXX0ltalhVY3pwR2JSekhLX2RpZkdWZjZBaE9rbHFkTDlTOERUbG54bHBMcEtvYWtZQkdxOFRjSXhlaHRzUFNYSU5nYjhyOEZxNV9zR05kSjR6VUFJa1d0SEdCUm1ZUGlYME94Z1h2cTBlMHk1Q2RidGdXMG0tUkcteWlwZzZ5VlBTcmV3OV9fQ3diUFp5NlFnWFptME5VeGfSAbICQVVfeXFMUFQzQlQ1WXVMX1hpRUpUMmR3VEZfNW5MQW9aMXFKMDM5ZGkwMWpiWjh3YjFXWEVadFJpdjNyNWVQU2gtZ0loSWJEMThhOUcxREpBbkxmdTRkNzBDSjl6bzNCZGtfT2pzcElVSnZUaXNKNGhMMkZYOC1rcnNUa0dXdGE5RWRTdHY0TVhMMUxFTnY4RDd5WWdyWmlWLXNVWUlEWHlhLV9odnhMU3A3Um1GVHg0OWU1MEk4STZhMm5Ka0ZmMm5kVjJTeEJMTzZWODI5bGx1NV9vcWRGS2ZVMVdrcENXSTNiUzJaWjg3MTQta1hBQ1dRRl9iNkpIZ3hzdHRLSXZnay1maGhaU2VlNGZFejAzMGdkVG5ab0Y0bUZPaUlnRUFDTVNZeUNJTUs3ZHRCRXZ3?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:05+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "Previsão do tempo hoje para Maurilândia (GO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com poucas nuvens",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQSEozaENvRlZyOWxXaWpKS2VvWjdhSzYyM1N5QjVoSXNScmlMQVZUdmN3TDdsMjk4QTMxSS13aFBoUGtJUG9OTExIVE50TlN3SjNhVGpIMGRKMWQyV1MyXzBfOUFXZTFCQVd4YkFrbThYd0ppZzNCbkt1TG9aVXR1SzlQYzRhWjVCOG1tZXJfSC1Mb2tUZmdMZG9RNUppZVlYTDFkdjJDTmFmeUQ1S2hHMUhUV2JRUVRmLUtneDFPSFdsSGlPWjhRNW8zV21MU3hMMkM5b0wxUHFCQVYzSVZYWk9CX3NEZ3NIYTA0YnFJVmhGM2hxSlRhVEt2ZjNmZGJxT1hxNWx3dXJBY0pLRzRoU2VUaXNXUl9EcGdmcGFkN1daWE03bmpKNdIBtwJBVV95cUxPdC1pdWNwcE1PVnpJVGhMa1E1UHB2dWtDMWRZU2VIZU1lQmU5aDVQS0c3czVoMFlndnFvelRzcE53ek1iOEZPUnNYNGZGSmtZRHdsaHNGVVp0dmZaNVppalZtc2JBR3JRdTZzNDBtZFNYWkVsU3cyc18wN2kxcU9wM3FOLVB1dFJna2RDWU5CZDZtbi05MThWdWN1Q3FqS3dfYTFGbjlRZnBMcUNjYXB4TWJWOTA0MUlkQkk1NnZSMllYUnp3M3NCZnFuR3FSbS1uaTF0aVpzZk9zRWRDRGxfS3B3QVhObWZQMGNnRGJveVRXZ0lxeWdWOUpzR0U5b0VjbjZmZDdfZWlvQ0Q2NVVURGQ0dFMtT3VSMjNKODdsU1B3MVo0QU5fZHk3N0U4U0NLdXk3b2w4SQ?oc=5",
+   "source": "G1",
+   "published": "2026-12-25T05:33:00+00:00",
+   "scope": "Brasil"
+  },
+  {
+   "title": "San Antonio freezes Christmas morning but warmer weather is coming - San Antonio Express-News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeW9UQVN1dFVmdWVaWkhQakVRT1N2ZTdvajNMZC1Fd0pReWdCTUJ3NDJBMF91N05YOWxVc2ozX0xOZW9LVVR5emtLTFRVUURQWGFhY2FRMks4RXFuakhueGdTd0YydkZEdzNHVGJWeU9XRUt2UmluZHNjeGNGcFUxMXkwdUxJdm1EY0VFcy1nSzVhcXVqZ0VNVHY2U1JQVHMzbE81d3FtWHBzOVZTWkVMSElweFdzWW12SnFOejc5YkRTRVBqOVE?oc=5",
+   "source": "San Antonio Express-News",
+   "published": "2026-12-25T10:08:33+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Alert weather: Several towns monitoring active, potential flooding amid flash flood warning",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNnBLYmRUb0hrWjRMc0JTUjlaeVhDRlFLQm1YMDhyYy1Pd1BsV1dCREhuUWppY0FyYWFJTzR0TzhqY0VZZkNvZzJQVnpqaFJZOVJHYVVGTEhnZXJDWUh2ZXJ4Y01IS1lTcFRMc1VxakpDVG1xeWg2OFdGRC16Yk95WWgySnV6X0RacC1KNVlHcW8?oc=5",
+   "title": "Track live: Tens of thousands lose power as Christmas Eve storm batters Maine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5",
+   "source": "WMTW",
+   "published": "2026-12-25T10:03:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Three day weather forecast",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYVlU0Y0V4UUtmd2EzdE9rUU9PVEFNOFNtd1RnRnJIek5mbC1CajFqeVNiVzJsOXBScF9HYm1jZG13QzhIbTBmNFROOU9ranJGQ1o1Q2ZlRFBnMjNULVNLcWVMSFpMNjQzRVJtTHRyOUI?oc=5",
+   "source": "Hays Post",
+   "published": "2026-12-25T10:02:48+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Christmas storm brings flooding, snow to NYC, Hudson Valley. When will it end?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNkpGaGZoRnRGR3E5T1NqYjJPZjlVWndnODhfZnBTWEpvbWxmRG85a044dGQ5NXRpS3BlS25QeXhZcUhXR0xIUGt1MFBOd2JxdUlIU3hibW02WTJ4NHBsNmFGb05BLXNEWF9uWmlrdzkwQWhPcFhWenVCeWJ6aEFiODE0ZVpaYzFuWFU1MGxXU1pmMDhzUmNIYVdoZjZ1ZFp0akNoT3BNaG5YU1lkNzFZYW9B?oc=5",
+   "source": "The Journal News | lohud.com",
+   "published": "2026-12-25T09:57:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Buffalo Bills Christmas game weather: Snow hits Buffalo, but what's the forecast in Denver?",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdmwzSHdIQXpwMkZ0X2xLdVBvZ1JVZGQydExDMkpxZWZ6UktndW94aEYyODFBMUVjTmxiUy1senhlSU0xcmI4SzhOQVdoVnJWcmR0d3p6cndNWENlMlNFYkNFX0FYTzJYYnZpQVRyMnQwNkRFREZQOHNtS2w3aVFfRWpCZ1pob2kzeGNjYzlfUkt4UjVxWVdRVVdEbnExdlM3aHdQTUZWN2E2dVBKc1pQTjRFaVV0aVBkLVMwbTBHVlQwUy15ak1ScmFRaTlMd1lVczJzeA?oc=5",
+   "source": "Democrat and Chronicle",
+   "published": "2026-12-25T09:36:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Rain changes to light snow for some this Christmas morning",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWDZLVW03RGRIS0tMeXNVWURuTjlmbDhJWUx6Snh1YUJGaVBlNGRTWnl6dDVib0J4cHRPWnNBSk0yWWhkZzIxa0Z5blA1OVZtaHZmeUU3czVHV1VpTUdMSzhjYk9lLWtvS09SNmRZVmZLaWJPbkRfdGRMaTk4eE5mMVRyOWc5enFyRmdZQWRhMlY4ZFFYbklVMUgzVGpRcmVkUm5zRkRlOFZONXZhS1haZtIBtgFBVV95cUxQTDBybkdoTHF6YjdGZmRYejljLVdfaWVDZ0pCc1prZW9HTFFhd3VZNXA2dmhvcEgyclNXblpQT3BDdTM3VVg2WEFSR2lOX3prc1pVa05LY2YzNjhiT3RFMFhKX3gxZjJpb09VRV9rQmJYZldHZ2t4UzR4SzBtUlBSWHRRT3pXUTJFYWJGczBwSDVwTEQ1ckhZSWxxcWN2NlV1WHJ1LTdfXzdldy1lQjZqdFJBWGFUQQ?oc=5",
+   "source": "WTNH.com",
+   "published": "2026-12-25T09:23:32+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "STORM WATCH: Heavy rain and strong winds to disrupt Christmas Eve travel for the Bronx",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOEZyQ25UWjlmdnh4dzZqUURPNTJWZEh6b0locmt5czFUcE84aXh3ZWF5UE5sUHI3aVlVLXRuMkNmOU1PbFRna3RFUW9lbXJyb21WU0hBbGd4RzBXclNfSkRueGg3b09XMlUtTHhza3JXcENCZjZYX0FLMDdVdWxteUZwdlEydHotRDNPUTloZkFaMjM3dEE?oc=5",
+   "source": "News12 | Bronx",
+   "published": "2026-12-25T09:04:37+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "North Idaho 14-day weather forecast",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CcFhWQUNKdThidXBnZi0wWTdMTm9KcWpGZlRNZEdqZGJPdXg2RHpwcXBfcm13ZWd6bElrUHFDLUcxM3dmN0hrdWpTYVh6TW42eXJ4SDlDWWM5ZGU4WDNvWkR1ZkVhc25SdFVqVGlYT3g5bUZHLWpRNG1xRHdaUmc?oc=5",
+   "source": "Coeur d'Alene Press",
+   "published": "2026-12-25T09:02:21+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Small Christmas Storm, Bigger Saturday Storm",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQWtNcHBHWjMtekIxT3NZNF9mWGRKcUpfOHpTbmVXaVQwSmdyTjRiS1ZvZ3gyZ2dlUVNZdVhaSDZmX2hSdTEzSTBaNDdhTm1paFZBdlZzaXB6VmJXLV9IUFhUMXRlRmFFLW9xQnpCa3FHZm4zZFc5dFlmUWhCSjU5UFJ0MHNVNjFJRmhnMA?oc=5",
+   "source": "Palisades Tahoe",
+   "published": "2026-12-25T08:26:15+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Maui Surf Forecast for December 25, 2026",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5aUU5haTVXTjE0U3hfaHNLenBBV0VkRS01SlZCUHYyVVc3Z21HdFNBSXQ0QkV2MXBJamZoYXR2M3Z1TS0zS3JRQ0xhWDdPQzZUc043ZXllME5GcUdGOWRJTFFxTDQxNWNCUXF3c2R5UUdfLXhpcmFZWUxQbw?oc=5",
+   "source": "Maui Now",
+   "published": "2026-12-25T08:00:09+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "STORM WATCH: Heavy rain and strong winds continue Christmas Eve for Connecticut",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMU9oR0FFQ0NQa1o1RE8yOFZBTFJOdE9leWdQQ29lSzhUbUxKb0tROVdfNWUzdGNrZGVyYXVxdzdBbFZsUXZZaWdnVFp6X2RkLVJVRy11MUJXVU1yOFZENFc0ZVVrdk5vR1dFdW1YWnpVeDB1Ym1XZ1NELTRNVmhjOFBTTjdsdHloVy1MdjZPZkwzNTJGS1hrbFA0anJ0bmYtQ0s4R250Yw?oc=5",
+   "source": "News12 | Connecticut",
+   "published": "2026-12-25T07:58:25+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Weather",
+   "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE1DZmlnTmdQSlNyUElQQk5IdVZSZTBUcXFSZ3pnZ3lrTUk2R3VzT3lzYTRCeWxDZk9DWkFaN0JR?oc=5",
+   "source": "KRDO",
+   "published": "2026-12-25T07:40:05+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "AccuWeather Forecast: Level 2 storm arrives tonight bringing heavy rain, gusty winds to Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NMC1vaHF6bzNMaWRMVXJVMzBLWmN2ai1tcVVfUDVORjNSQXFNSXF5c2VzZ1JadFVpc2d6QU1QV0lpOXprTUJEYmJmOTdscmRoQmVkTWZoWEtxOUIzRkxja1luNFFWRkMzZ3BEMXgtMjhUZWFpWVkzd0kyZ9IBgAFBVV95cUxOWUlqWFp5X2otVDRzc0M3di1QRC1jV1BwaXBxeERwMzlobDF5OFVUNjlpVWQ0YVhzQjl6VzJqZHNrVHRiWXRzRDdTMC0wVm1GOG4wOWNaaF9WU2s2YlRlMElqTnFWNDNkNVFUWFM2V0ZMN3I4a25OelFndHdPNm44cw?oc=5",
+   "source": "ABC7 Bay Area",
+   "published": "2026-12-25T07:28:30+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Alert weather: Flash flood warnings in effect into Christmas morning in northern NH",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR3ozRVJCTW9XQ0p1OURFM0JndzJIU0dSX2lnS2xJeEV5R21ETUZQVjd5bzJ6d082Zk91d2JpQUdkY3I2VXZLWHZ2VXFGb3gyOHRISzhETzdKc0ZHcVRzR2lzNnNNaTAzSllHWVdZR3FKTTBubnpQQms4TGs1bDlHZU9nTFF4YWQ1NkRUTW9aQWo0M0xCcmR3?oc=5",
    "source": "WMUR",
-   "published": "2026-12-25T00:25:00+00:00",
+   "published": "2026-12-25T06:34:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Christmas Eve weather forecast for Phoenix area",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXdHNjVFXzRpeXEwSlhKTTJLaVFLc0ZPNEprQllrenltNDg5bkVLalMycF9XX3VRQVNHbXljMW5IckZmcVhVOTZsTUV2OS1qZlM2ODhCcXlselUwbnVKaVVNZmxOYU11TmVRVTN2aGluQzF0VGs1UFB5LXVMUklockdVQzFMY0NPR2dUaGpsWEE?oc=5",
-   "source": "Yahoo",
-   "published": "2026-12-25T00:20:00+00:00",
+   "title": "UPDATE: Winter storm watch affecting Northeastern Trinity Friday and Saturday",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ObVhLd3EwRXdzTEMtN0dwdFVTTWJXNWwxVHc5TnN0aE1QMzQtTTI4TTl2bnNvVlZ0THdjaEJBc3lxYjVXNEcwQ1FiSndaUTdES3gzaTcxVmh5V3BmQzdqN1FuX25iOWVFajJVY2Z5Zw?oc=5",
+   "source": "Sacramento Bee",
+   "published": "2026-12-25T06:32:06+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Boston 25 Christmas Eve Evening Weather Forecast",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNFpLcTIzdENRaF9oWmQxa0JhMnlMdlpsbDBGU3BQdWMyRkVNVEFncjhRNFVQQ1dZaTRBVUQtTXBkQ0gxeXNtNHZMY3M2LVd2WjV1YUJsbTg2Z250U0JzckV3SzhTTUlXOHl5TWlvSzk2M1BpaC1wRTAwcGlxT3hqM09veXBiT2FYX1Q3SEtSWE5zQTBZbnZWeThlclM4VDhpTkJWQlQ5OU9pSFVZZnJWY3JXbnRSTUpVU2oxZTQ5SEphQ1Y4M2lUVVVhbm9LU3YwODZaZg?oc=5",
-   "source": "Boston 25 News",
-   "published": "2026-12-25T00:18:19+00:00",
+   "title": "Kauai Weather Forecast for December 25, 2026",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPa1p0THFqRExUYTROUGt5bEN4WXF5R2d1enhUTG9QTERLYjJ0LXJ0MjNoNWVqWFlNYm1IRnlsTDkydGUxOXR6dDhSWWFIT3FHS3pkclRLSE1BZmdjTTc0TE9xWjFwLTMzdVZvME9oeC12UkZKZ05qaDdIYURuVWw2aThlNTZKbnc?oc=5",
+   "source": "Kauai Now",
+   "published": "2026-12-25T06:30:13+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Weather Forecast: Snow Arrives on Christmas Morning as Temperatures Plunge",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWZLT3g3TnpORndjb1pqNkxjQnNOT2hfU0FaZWVjTGF5blY5YkFyRlFZRjZNMnZNM0R5Zno4MnNibVlvX244bXZCMTdfOENySzg0R2lsRWJCcll0RE1IUTJWd185WU9SR0FUTy1NUUR4ZUVuRTNuSkVYMGRCcUg1b2lWTU5rLTdtcGN1dDFxeTV4NlA5Q3hHMnAxRVQ0TVF0U2ZvUUlSNHFrbUtrZVZaV1dLeXpZeVAyZlRyaUJB?oc=5",
-   "source": "Finger Lakes Daily News",
-   "published": "2026-12-25T00:04:42+00:00",
+   "title": "Florida Statewide Weather Forecast: Christmas Day, December 25, 2026 (Video)",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMHA0WWlsWG56Zm9QWEcxbUNoVmVoZnpaVWZ2RTYyODJwT0pxU21aUS1Nc1lxUE1Fd1lxZXpxc2ZuQ280TTZLaUMxY0l6RDBFQUY5NU41bWs0TGl5RUlLUVZBYjFHWUNReDNtUFdNLU91TGc4VGIyOUJFZTM0TnNhQnZiOUxxNzM0LUdYOHJDMG9reDFvckQ5el9fQjB1dWlH?oc=5",
+   "source": "South Florida Reporter",
+   "published": "2026-12-25T06:25:39+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Christmas Eve forecast: Dry weather, gusty mountain winds",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdExKdzZjRmpoUWo4WmdPa3N1aVNSZV9BUEtHUll5Y0pXLS1hVU5yQWxfZkhJc3BKM0ZuTEttV1IyWDFPUWk0Y3FkRDZLclZ0Q2laa3pfZXBSWnpKRnE0UUVHUzBHWVFucVJ1TE9KTGxHeUhoSnBfVTZScHdDQ09vcVJFcVBpaGNWNEVhVlZXcEo?oc=5",
-   "source": "KOB 4",
-   "published": "2026-12-25T00:01:31+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Christmas Eve night and Christmas Day forecast for Chicago area",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdTVlTV9tNUJ1NV9iTzBiSEhNVFI4WnQ4THc1X1JxZmRGWW51ZDNBMGxCOFRXNnBZSHN4c3N4TElRRUhqUzFENlpRWEhjaDB0ei1OTWZ4Y3liUk44Q21OTk5OWEdrLWlFRFlOZUdsdjN5Z2tjenBMQVp3eGhZQmJ3QzNGNTIza3o1T01vbUlmSlpMNlpMdW1hRnltUVJNN1N2UTFOR0dzZHE5dVptYndjWdIBuAFBVV95cUxPb2JYQWVMd0R6N1hPSVlJeVNaUTBoY05BakI0VXV5bXVZeEpPZ1RRS1NkZWUteGFJTjN4SFhKUWN5SlpLSW5EWnpnbkNIM1pOMDNOUXBqdnlHb1VYOWhlSjFqZzdBdkV4dW9aNUZQQWhPWGo5bUtRNEhadHZBT19RSHlHOGxYek9xcnpZWlZJLUxBTDJGZDBDb19FUWhRMWdwZGJOVTZzSTBWeVVCMERLeHZzRTUtX2xM?oc=5",
-   "source": "NBC 5 Chicago",
-   "published": "2026-12-24T23:52:48+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Forecast: Warmer for Christmas, slim rain chance this weekend",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVTYwWlV5ZW1SUi1fc3kwekt6R2RrUVpLRlBHUlZpRkJqQ3hfMXVET0pPX1ZfbnV6YUVCZE1xZ3FRbGtRWVZUSkRwUFpvdGp3SWFLV0JsQjZ4RHpXZ1NFQ3pJaVZvNHczTzhUTDNxdXFtVWU3MllmQTlYSVpLUm5qbDRITmpuR0t5bndMN25oS1RRTlNpeG54RTZXYzFSZ200YXFZbG5zU0dNMHNsdF9RSWh5ZVFjWGRiODJCU2ZIVDc4elRCLW5qX1NRSUVFMEtJZWJQUkFjLU9wR1RFUDhoSmpLYWJ2R00?oc=5",
-   "source": "Columbia Missourian",
-   "published": "2026-12-24T23:52:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Texans vs Eagles Weather Forecast: Rain, Gusty Winds on Christmas Eve",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOOGlSeGwweVFqZ3hLaGhULTQwbW9oekt4UUlPaFQzNlROX0RPUG54UTZRSFQtYjZqYmpBZUtvVHFESUdJZ0FsWFlPUS1xNVBDN283ak1JMUNjdEdzVTNEUGdIZVpadG44SVpQb1hSRlpIcE5GeDFCXy1scHA5T0JOWHNmakNYSjg?oc=5",
-   "source": "Covers.com",
-   "published": "2026-12-24T23:45:00+00:00",
+   "title": "STORM WATCH: Heavy rain and strong winds continue for the Hudson Valley",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTGV4MW5yc1ktU081YTRqNUVPd1lNMGF5SjRpNjVIU0VldzhXOTc5b2szTEFFeC1YVXEzU0ZUUFNrd1FHakFCZWVmSXJ4VGNqeFFiVkEzM0NWMW93c1hDR25tbGVockFSSWhzTU9HMmJiMm12ZFMxbHVsVGNaRjVyWl9NcnppU01nTEhQdEhwckFURmh2MlcxSHl6aGowMGhKWTcwbldTdFZ4SFdiVVVR?oc=5",
+   "source": "News12 | Westchester",
+   "published": "2026-12-25T06:02:47+00:00",
    "scope": "Mundo"
   },
   {
    "title": "Winter storm disrupts holiday travel across U.S. with snow, heavy rain. Maps show latest forecast.",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43bUZieVhwRVJwRmJseGRHLTFDSXlvNW5pVnRoS3RaUndEUFdWcjR0ZEIwRVZSUWp6Rmh6Qjdib3RraFRHNWx1TXpxT3p1NHlucE8yVTJYOWxMLUhtbXo0RHkxNEp5WE5YNUJ4RmozLWNJdUZjSkdTSmxybw?oc=5",
    "source": "CBS News",
-   "published": "2026-12-24T23:26:27+00:00",
+   "published": "2026-12-25T05:56:53+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Last-Minute Picks, Weather Forecast & Closing Odds for Texans vs Eagles (TNF)",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1JNeTJwRkgybnZvWUoyLVNCbTliYlE5OW90VkRrOXVjMk5TQXF2alh2Nk5BVkdHMDBpd2ZMMGNWODNjb01Ud0FFOEMwMWpIR3ptcV8zV09HYkpDZ0xhVGJyT0tqbHREZjNQUmJSTDdzM3cwM19JUXljaTBlZUpkME5ZQzJKREs0RUtEX2VqRlZnc1NCVWNvV3lGM3ZvSkJDWWpNd3dkZHI4U2VNU0E?oc=5",
-   "source": "Sports Betting Dime",
-   "published": "2026-12-24T23:22:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Christmas Eve storm brings hundreds of power outages to Lehigh Valley; region still under flood watch [Updated]",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObDVsLVhQeHh5NFNkRFdZd1BnMTNYd1QtVzFESi1Qb080R083bk8yWm80bjJFVWRpZEVfaUlSRUQwZ2VKV0xQTFJWZkNTVlhPTUlwSEd3SGpKZXQ5YUVwUGtoSFdoTmdiZHFPOVJqOXpQQ0tHVmxXVXZMbTd1Yk5sbVZ2b3l0UzFqZGs4TzFMX3NRcldLVkNKUHlwYnl4RXdFWG03ZW9CcFd4d3pXX21XS3Rnb1pGbmtPVlNB?oc=5",
-   "source": "The Morning Call",
-   "published": "2026-12-24T23:18:05+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wcm5uUFpBb2dMbXZGa2dxTEt4UW9tT0oyZ280Tms3TEhsbUpOemxrZmxpSS1PVkUxVEtqNHhpaERvLXBLVmRsckUwbGFmM3REQkYyTjB4ZU9vX1U?oc=5",
-   "source": "BBC",
-   "published": "2026-12-24T23:14:29+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Boston 25 News. . Holiday travel is in full swing at Boston Logan this week. Though this year, mother nature could make the journey a little more complicated. With rain and strong winds in the forecast, some travelers are left wondering whether their holiday plans could be grounded.",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSTJ6Nk5JM3FsZ2NaSk5jRlliaXR6NGlUVnBkb3J6T29qSkNVTWJIaGZ5RXZoSG0tcUVnS1diMzhvZ0pDdzhKLWdKalkxc2xxQXRiZG15Ymd2c01rR1NERFNQNGRaYURqeVlLVEhBRmI0TXZHcnhTTUpyZmdGT3B3VmE5VW5iX0Fod2d4RmpSNDZjX3lzN0tYV1NBUXFlWUVwRFMwbmhvY0o1Y2g0Rmxjb21mazdTVHotR25RUHNXeDN3b2I1VlA1RDZkZFlJX3k1cFVucFhjRko0Zk0?oc=5",
-   "source": "Facebook",
-   "published": "2026-12-24T23:11:29+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "The New York Times. . A storm brought heavy rain and strong winds across the East Coast, disrupting travel on Christmas Eve. Thousands of flights were delayed nationwide. https://nytimes.visitlink.me/4242C2",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkJiVTd0TnMxb2YySmhPa250R0VxT0ViN0VyV1I2Skpvbnc0M3lIbXNwOXhJNjlNX2F6TUY0ZEZHSVZ4TUpVcjZtZ0NsY1ZFSEJyS3VaUldFc0prSDBHNjUwMEhyUEdkcFZJRmtZTlpoaXEya2FKNEM5R1Y5SV9wYkY4TXNEelAyS1hiZm9TN3VwWjNOcE9NZC1yaWlrekZoSk1qSVBfNmNucHpIZGhYandwNGtFS2VuN09GcG9FQWdXT2ZMQnpFMWhfTmJNMVdheGYtNQ?oc=5",
-   "source": "Facebook",
-   "published": "2026-12-24T22:55:02+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Millions on alert from deadly cross-country storm",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fSnlVMTRGUHR5ZWdmOFlUa1djTEhTelA0YmhWVWdtUi12UFBLaGxmYTFrU0kyWWNMRTVqcnRYcUt4U0JfeTZFMG5hbHRRSGhGUXhtWEdsajUxOE5UOXhRcWVPN0UyRGNheWZHTHphX19rUVVPenZvRA?oc=5",
-   "source": "The Weather Channel",
-   "published": "2026-12-24T22:52:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Tracking what's NEXT for weather in Philadelphia area as Christmas Eve storm continues",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYVNOMHdrVTJBUVZrSmJnSmZUMkFJOFhVV2IxeHVldXBxdjlWUFJGajNlTmYwQ1hIa01xUnQzMGpPZ1hwVUo5LWZ0NUNtX0l2blRYY0FXYXdaelZQWXNYSmdfa0stVFhFTVpFenZiMDdlQmI5Z2dxYlc3OU5uRW5lZzJHZGxaTG4xbnNkQW96NUdDQ05ZeXNsNXJlNDRxYThid0lLUXdpR3p0NUxHWG1kcWtyY244TlRya2pVNU5pVWhIMHY3NUp4UQ?oc=5",
-   "source": "CBS News",
-   "published": "2026-12-24T22:50:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Long Island storm damage: Christmas Eve storm batters nassau, suffolk counties",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdm9VNEdRRkotR2QxRFFsMGdWRm9JSzNLa0oyTDg4enhROEJQT3l4VXZaVEY2OUQ3MUVZbDJnX1RyWmViY3VQNzZXXzRTMHJ5aWt4S0gyX04xX2dFaVF5b1ZJWkk5M0xNLVdiUzZEMWZ2SHF5UWhSczRfYkpnZzAtZkw0ZFhiOW95cS1KMHV5WkRvSjhiMGJJeEJJZjdMaE9HdFBlaEE4SdIBrAFBVV95cUxQM2FpVHYyV1NGSW5TUlFDcWQ2UWVJM0ZIcmxQaEswdEpaWWhWZVBHVzlsMVpWdEhRTXNDb1lnU1YtdDNuV0NmREx2dTh1M0NnX3FHUTZDaDVQZmp1MkF4UXVqcy11aUJMM3lYQmxrbDdOVGxVbncxUGdldlZxV3djc1AycE9FMTZFWEstZjdsTVQ2UTdCVFd4V19tNWxIa1hCVnBGUGdRQXR3X1Na?oc=5",
-   "source": "ABC7 New York",
-   "published": "2026-12-24T22:40:38+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "First Alert Weather: Rain, Supermoon and Freeze Watch for Christmas Eve Night",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ1RmOEtoN3JXZjhwaV9mNE1Dem9EVlVZa1JBRlNSMF9BZk1LZ3Y1R2VEaGRzOUc4VGs5UGxVaDliZzg2cU9QSjRmM3VTV1R5MTlnUDU1MnF1QWNGclp1ZU9WNXhod2RZdGgtTE1uRHU1cTlhekRvOHI0V1A3MzNiYUowMW9SQ2pncnJLdXVPYzgteEtwb3h3akotdU1UWGZMSnfSAbYBQVVfeXFMUGE4amt2MnhfU3pIVDlKc3loVlVjZWZpVF9DRGljbU1xZUVUSXZlRUdKN0hDWE54QVkwa3VMUENIRjE3d3BIZHdISm5wY3Vva3JySC1LZ3duU1hNbXlMcW5xN2V4cm5CNXZOYk5MS3MyNXZwVjNQTzBxbTI3S0s5VEVjeHJ0NVpVemVfSGduc2Z1RldfZ0RXYkFJRWs2VVBoZzNmdHEzT1RYSHdXb21KOWN4UkNueFE?oc=5",
-   "source": "WCJB | TV20",
-   "published": "2026-12-24T22:40:36+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Christmas storm brings flood, wind threats to the Northeast",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPclo4Z0dEbFlBeklLM0NzdUVpUHBCMjJvTm9McGFmX2ltcjJJRWJVM1FXNmtidDZVT2xlUnMwem1oUHA5V19pTl8zSnBrZTNNZmpPa0VUSk5zT0FGTXNvX1o0MzlLazFubkhCQTJ6Y3ZVdWZZZm5JRERsaG9aVHpPbUZESnF1eEFBT3c?oc=5",
-   "source": "The Weather Channel",
-   "published": "2026-12-24T22:37:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Storm Alert Weather 3 Forecast: Blowing snow, cold temps headline Christmas Eve",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVBJTFlUcWlYa3VqRnJmaElIWHFoS044WUFBQjNUaS05NDJ4UGtaUmdCWWU3WjFQM1RyZFExWDFyYnVfMWFPVGJDbmlXNEFzZFFzVUdpNERXN3FmcXZfbzg0SnNfcVNEeUMxc0RGX1hhNmpQT3pzSnJjeFdwQnBsOHFSam5hN0czOEVfR2dqNVFOUVhPbG9RejUxeFRlLVMtNGROdWJoSXFBSDN1ZVhEUElmeUl3Sl9RY0VNc0M2OVBWQXZLQXVIQmhKVkdiOTl4R0NIZVQ3alUwdzJSV2UxVU1JSFdQekF2ZTJZYm55cXhYMmlUcnA1UQ?oc=5",
-   "source": "KIMT",
-   "published": "2026-12-24T22:36:33+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Storm Track 3 Forecast: From bitter to better thanks to a Christmas warmup",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWhKTnVycnJNMHZoLWlNbkhqNXpYbnBoLWlYeHFDLVJrRVVkNTZaOXRaVVYtaWlwVWVhMjVZdEI1bFRjb3ZzRXczOVF2VjYyX2o4c0hJc0NIY1JxZTVQU2hnb2xGZG8tdE95c0o3MFJJdWh3SHBjb3UxSFNxS2lkUXRmY1F6cGlYLXRTRXYwODZyZnRTSFo3MU94ZmR4VjBPeFNPS3hzWDVXd0dWRUEzNmR2OGdFUdIBuwFBVV95cUxNOFAwM2VlOEc5SkV0VG9hNjEzZVR1UW1COC1Od2xwckVMR1BLdmtaOVJ6X0tXR20zMGZUV3lfSlVPYUMtazlkbVpxLUcwa1B0Z1pwc21XR3FKbWpsZnpaWU01c0NqR21IYk13X25jRlk3TTRyUVpjbDJlYUpMV3FfWHAzYjU1cXh4RXdsTzQxYk91eHFLSzhvOUE3VDk1NHNydFd3cEIwT3dUYW5QUE0yY2gtLXE5ekZWbExz?oc=5",
-   "source": "KSN.com",
-   "published": "2026-12-24T22:34:10+00:00",
+   "title": "UPDATE: Winter storm watch affecting Northeastern Trinity until early Saturday evening",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wNUpiU1B5UmVHclpUS2hsNlppTFVFRjJNNmdhMTd4RjMzaWltTGRBYURrT3lyVkRtc1dIVGZDeUtJc2R6ODhYMFk4WkVTS25DNThoWWY5dTV5SmF3QUNPMHd4YklXNi13TlMzckY3aS1ZRU0?oc=5",
+   "source": "Fresno Bee",
+   "published": "2026-12-25T05:50:47+00:00",
    "scope": "Mundo"
   },
   {
    "title": "Storm Drenches East Coast, With Rainfall Predicted Into Christmas Morning",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTlNUYU0zcl9tZDEzamdONHdadk82RmkwSnlQTDhySV9oUVJ1MmphamNza3REdkNVMnRGTThPQ2tIam5LaUVvU1RQR0hXc2hVY252Q3JnUXFBZ3BEdUptdnBXQmtadlBQWmJza3Z5MWRwTDJiSTBPNlJabHVCQzg5aW82UQ?oc=5",
    "source": "The New York Times",
-   "published": "2026-12-24T22:29:00+00:00",
+   "published": "2026-12-25T05:38:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Tampa Weather | Thursday evening forecast",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBSTmRORENveTBqUExTdk1kYXB0MFFQbGVLX3J5VFcyT0Npc25abXEyMXBVQ1FEQUdpaVEtQ2hkSWljRDJiaVJnQ0xBblNSY3BYV2VoX2JNR3V2TGJMWGFrZUtB0gFnQVVfeXFMUGlnRzg0Z2pBUUswUlgwYTlGYVY1SVhHZW44eVA5Sm9STW9BQkp0ZUJlVllnLXczd0N4cWgtWC02LXFTb3RTeUZpcmx6ejZDdERTVk0waDZmcnpQUTNpLXFJUU14MHFNaw?oc=5",
-   "source": "FOX 13 Tampa Bay",
-   "published": "2026-12-24T22:25:13+00:00",
+   "title": "KPRC 2 WEATHER TEAM UPDATE",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GcFdHclpzV2NBeERjTVB6eFREZzRyaGl6Nnhodm02VjRTbktQaENDX0RCY3gzb3VPZmE3SnVqRm5sdkFNR25QbEZvcE9fdEU?oc=5",
+   "source": "Click2Houston",
+   "published": "2026-12-25T05:32:02+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "LIVE UPDATES: Downed trees, power lines and power outages for New Jersey as storm moves in. Here's how your holiday plans could change",
-   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNb2xVeEdMLU8xelpWUGFaT3pyN3Y1YTFPSWxKUUNIZldheWlpcUtsRUtEbnlteHh4dnhMWi14WlhkdGZzZ1lmZ1MyMHNkb3ZrZF9NNjVrWV9oR2tTcHBzNGZwUDFIbEpfd0xmbWlqZDBnUXVkaGJiYmxPazd4ZlVCUDdwWENjUE4wVFhMXzhkMEFMaDYtanUyc04tR2JCdFE4MkhzWXdtQVA4OXQ1TkhjUl9MNDJ4RkIwblRkS29tb0g0WUdUTlg1LU81NThSUHFWbmhzZXRPSUQtc2wzeEM1THpObnZ6UTVTQW5DOTRoQjRkMzJJR0VEd3NHR0VsYUh5dlYxMzBHQmJPMHlUTnFQcw?oc=5",
-   "source": "News12 | New Jersey",
-   "published": "2026-12-24T22:21:38+00:00",
+   "title": "TIMELINE: Level 2 storm Christmas Eve into Christmas amid gusty winds and king tides",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPS0xadnZmUkRFcnlvM3IyQTVDMlM1eHB3SkcyT043emJSWUtiUVQ2amZYNjJiVm15TF9OeDN6UXZ0YTZvS05pdGlDZDlMM3A1SnA5b0lSdllQSW9QM0xpaTNkT3FwVFB1Q3JJNFl2ZUtkNnJuZjdPakJxVkVncmprQ2NuVWd3QXlkanRVdVhoRkljdmJKUVhGaWZyYkRlOS0wNXVCc01fUU8tOXZNZzZNYk54ZjM2WXdKRDhVc3A5RWo1QUh5Z1FGU0VTX2jSAdIBQVVfeXFMTmNad3QzWFMyLXloYUJCX05xYlNCWHZzZEp3Zi1EQnRwbXVHNFVZdWE3Q0NXTWtoZlJDMU1UNEg0bWI4OTlKMmZuRHQ5RExfeUlmNnBUUUJpY05OczZIRl9VQUdYbjFkM1drQWRhMXcxcXFQcTBoWEJaNHlYZnZXeWRYWkd1YzRzc2JaU1NJWFhWWFJCclBsaTNLV3dFeTVkODVjM1F1VW5JM3hwcGpOblBmLUhDZmkzQktyZUNjb1Nwb01uR3V4bGhmUG9ENDItSjBR?oc=5",
+   "source": "ABC7 Bay Area",
+   "published": "2026-12-25T04:44:14+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "How much rain fell in the Christmas Eve storm? Boston forecast",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1U4X3NBM3ZkeUNxMTBCRkkzZ1h4SXdFc2xlQTh5dkFoMzdKblhzWXc3UTM1amRLbDMwaWpWalREVkdINm5mbHBFZ0lPamJGVkxtYUVERm85TkwxWk5EVWlRa2tXMzlGU2JPNlpxRE95SEFUZi1SMzQ4cXhCdTFqWHFJT2s2aTVIT1JKczNlMU5ONXp6Y0Ric3ZPS1F6aXp5SGhwMDZHcnZJWEFtUVU40gG3AUFVX3lxTE1heGVyTll2bUF3SWNLMHdoR1RXemtEdldlZWVyWndGWkhzdzYzcjJXWnZVRl8zZTJ5aDlVWWlYMVZrNEpSVWRLb0FxdTJGMDItSTJxSjc5NEZ1MmE4d0I3bVprRXhUWG5zemstVWpsSWRVT210ZEtVNEdsMVpZS2NkX09BRm5aWVdNU25HVExtSnZUc2ZFZVZKeDJoTTVTQXMtVFlfNlFiZGx6Y0xoTlBMMTV6YWhCdw?oc=5",
+   "source": "NBC Boston",
+   "published": "2026-12-25T04:35:36+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "KLST 6pm Weather Forecast: Thursday, December 24th, 2026",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYzJOa1FMejE3Wm5nNTNzNEI1UVZmNTh1RlBiWkFGdUwyVjJ5bkd2NDR0ME40NjBlRjlONFZCbGZoNWoya216M0NJNjJTWURsakl0M05rQmJzU1JlbUNidDhfNEw1azhzNmVtbzFLamVEY3l6eUtmQkZjMHgxX2kzUTh0X21OVjIyT1l0OGZtVmgyak5ldVVZbUxIZ1gteXZtZnlaUEFMNGNBUdIBrwFBVV95cUxNTm5ReDVOdC00ZTZSd1VnZVpSX0M5TWVza25WUUwwQjQ4OHRpMUs4eFNDYzBnS3JraGZkZ1gxQ3l5N1pXUUE2bk9RV2VteEtOc0hQMk5PdGtZNWI5TmdDU29tdmtEZjJ5ZFdOc3FlNU1kZXM4TE5xYTF3elpZZzljZWROQmYzQUxBcVRUaUcybTJ5eHdDMkxDLTRuQ1dpakdWcGNFVmRKeGFDdTNuLXVj?oc=5",
+   "source": "ConchoValleyHomepage.com",
+   "published": "2026-12-25T04:24:35+00:00",
    "scope": "Mundo"
   },
   {
    "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
    "link": "https://www.nhc.noaa.gov/",
    "source": "NOAA NHC (Atlântico)",
-   "published": "2026-12-25T00:58:03+00:00",
+   "published": "2026-12-25T10:20:06+00:00",
    "scope": "Tempestades"
   }
  ]
