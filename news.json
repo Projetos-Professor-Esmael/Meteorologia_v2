@@ -1,354 +1,179 @@
 {
- "generated_at": "2026-12-29T23:29:46.649652+00:00",
+ "generated_at": "2026-12-30T06:08:57.801738+00:00",
  "items": [
   {
-   "title": "Temporal ou \"sauna? Como deve ficar o tempo no RS até a virada do ano",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY3FqeUo2Wno4eTZWTnMwampmT1Q0R1NjblJOY2pyZUQzZ0w1WGw5emE2RE8wUmZhTG5CR19DRG9Vckg2aGV1c01jQ0VMUzJFSngtbzBsS05yR205cjFCUmMtTkoyeUtqYmRsbHRwS0VJQUtyeTREQm41WWR3N21TOHdFZHF6VU9OeTdRY0Q3ODA4TTgxSlVEZDF5UWxtMU5aVWxOZDF5d0prQ1I5Z0V6YXlzUUQzYjBVdEota1k1TDBEYlpCYk9uNGtQcUtWSjJVdnRBMXgxS3NNTXRIOEwyUGtiOG9EaFMwaWJLOGFUMmFCZw?oc=5",
-   "source": "Diário Gaúcho",
-   "published": "2026-12-29T23:06:58+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo: veja como fica o clima em São Carlos e região na quarta (30)",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUW02OUxaV3RzVU5Ga0oxR0VYdXR5NnIzWlgtZklzMjVMT1dDY0dPckRMcDNvc1MwX3prLUtTS211RUdDQWpWV0FUMGh0S2NkMU1uaDJEQkhuTGQ3NzIyWGJyMjlpUmt5b05EMG1ya0hMTEp1eDJxX1BRRURUdm9UU0JCcmhLaWtSUDNkSGVTU01rSzBaTTVKMWlhR0Rrb1ZOUThLS3dwSnhTSjhseFB6MWNSdmlPZ1g3MDM2QTRLOFhLR2ZqYU5zWkQ0NUE1ZkxQYmo0QkpfNURRNlFJcmQ5QTJ3eGhiVldKMV9CNEk3QnkwN2NiRFI3by1DNHJhbknSAY4CQVVfeXFMT05VX2xzUjQtZ2hwLTl2WWp3UEpVRnpWYVBVbUdaR3NnVFFFaTB2YXVxd2NwOENUWVpRQXJETlEtaEcyYXJfUmtjNDVXSzgtazBzRTZwbkNyOUIxdXo0cUh6bDRqR0p5SWQ5T2RGT0pSZmpNcHRlU2lUY0FhNmJYRDVvSmpGQXNzcUpueVNVVnRCUUU1VVRXbUhLdTFqWHJMT2VoQmFrTklmbmJwUVpEclU5M2Y3NjJvRUVjQkY4b3ZyZE9DRVVwSDQ5czVlTjhQZVVSQWZvTlQwQUhTMDNacmEzdVpnaGx1NWpkNThZcndkQzYxRzFOZjRPOU10SVFhX0xfbzU2aUZLMzRITk9R?oc=5",
-   "source": "G1",
-   "published": "2026-12-29T22:49:39+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Até quando vai a onda de calor? Veja previsão do tempo para o país",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaDBBbE9iNmpNaS1mTlB5UGlDRTZWVEhsVkhUdGg2YlNrVUFoX1VTb0tGbmU1ZlN2YXk5czI4X21ZYUtLT1ZYRWZkZDFYQ25QQTNidXIwSmdZejJzOFBGblRELVpMUlI2UjNpOHQ0SGRYQ0xVOW1jNjl5d1hVX1lSVm81eUkzb21tNVBUcWRNZ3lnYlo5cWVyTnJGVlhQZw?oc=5",
-   "source": "Jovem Pan",
-   "published": "2026-12-29T22:00:40+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Central para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM2p1S0g3Z1RqNXV5ckp2UzZtcTgwX2xiUUVVSUthcFZTdFF3N3ZsWjRRTl8tYVhsenVEQmIwem9yX1I2bGEtUWhIT2hyd2ZESkUzRVp3dXdIcG0wYnZ6QUF5QzhQX25qa2pXUld6YXZFdlk0aEcyYzNVVWJyVjZWZmVkb2x0VjhQQktJUkhreXFQSl9xcTRjdUg0R2g?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-29T21:52:02+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Oeste para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2E0ejJMTmxBbmRpMGE2enBHM1JjdFhobzZ6S09Ed1ZsTVRDSEZZUHlWaF9jZHpvel9SbERSclRXRmdTMW5fOFlRTG9NRmJtOXJUUl95eF82ak00cTlsSlh2RW1DdG9jMkdhV21ubWU4VDNmMFpPWVh1c1Jpd01WQUxsOW56T0VqT3Q0cVRHQWtOQkx4SnNkZnZn?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-29T21:08:55+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Norte para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdWllc3pFNy1QWnR5M0hyQjJaS3d2cWwzNTdYTmR6cFNDeXM5YUU4X3ZFSXZmVDJHR05EaGZWZ2hIemtNRXplX2h0cDBSYUVwV042VmY5ZmxEVkFQdUVaMGtDeUVoVXVsUXhYQmNQNjJRY0pjZWZkbEpsa1UwZkhmenJaSkU0YmpfVmMzS0VQYXAtdVZGb0d6ZUFn?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-29T21:08:54+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Sul para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWkp4eDI3X0pVaEpSNUxSNVEwNjN4ZEVVNjBidGFTWjJTTElqN3dlYXZhSVc5T3NJQTZBYzU0RURVbmd4M1lUR09lcmdvMkpKSVdGcklvRDFJUF9JZm9tUW1BSUpLejI4em9VdHB4QVFaU3FhOTYxLXQ3NWowbFppM0lOcmtNVFZHNFVBUUJ6cGdhZURLVFJr?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-29T21:08:54+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Nordeste para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNc3BBZk5ubXo1RlhlN191ZmJmR0FUdTlSN3NjMGNnS2tzQWo5ZlZteENaOTFJOFpubERTNkF1eG1BdDhTbzZpOUxjampFY0NUSGd0YUZCczREbFFZcFRTc0RZV2V1bVg5aXJRdWs1Q2pma2lxanlreHlhSzk0SXdGS1o3V1ZOSEhVX1BSQkpKV3JSNGdkMDFqZWd1UlNHZw?oc=5",
-   "source": "O Popular",
-   "published": "2026-12-29T21:08:49+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo no Centro-Oeste quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQzZ6WWRySlZRejFSUDA2NFY5VkhTZGtMdDNEbTE4Y00zYkZoQ1pvaEJWc19wMFVMQVhQWThRNHljQzkteXk0SkFqX242bU51RFBGUlR4Zi1iQTF1MVNuT1JaQ1RQV3M0NURSYTJxRU4wZzdxR29xc0xCNWdwUHBZcFhXS2lTYzdGSmNV0gGQAUFVX3lxTFB4dkg5QmxMRnE4Ykx2N3VtUmFyTXpJVU1SZmxSbVFCRkdQc0RRQmFScUxkUTZmXzhqSVVxa3NURjl1WE9pbDZqSlFNaGNtWTFXMHFwbV85UXg0NkVJOFF1VXYtVFFBRFJmUnhnbWZEelU2VEZDY280WEVzaXVQQXN1ZjliNkxqQklGMVhGYmc5OQ?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T21:00:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Região Sul segue com previsão de pancadas de chuva nesta quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOd01HOV9LbWNsaFVhTzQyZWtRb2xTQ29US2hnS0lSMXExWFdLcmRlMW1NUkZaS1lSTW1PVHQ2c3lRWXdTT3RTRnd0U3NPVjJJMVBDcmU0MnpOd3Vkc3liMm9NY0U1SkZWZjZ2VjRSQUc3bXd6d1hjSFA5bXUteHFxZlJ3dnFvN1lDRWFwYVBFWGZPWFlMeWJQMERPeW5xTmJKREsyZEZSZHJNUdIBrwFBVV95cUxQVmJsUkdzQnpIU3RRSEE3NzliTjJtc2lEaWtCVmZvd2lKRndXSDRBSUx5VEdkMXJISFA0WUFjYU9ZdmZkQUNkMVlOOGdJWTRkMGxLQmdJLWhxaHlUaE5ydEkyMVA3T2lsT29jY0NkWGpLVFg5MS1YY29nQzU1MDJzRDdHS000YmJQSC02b3Ftb0JDY0x4Y1ZxSENlSUZpSWRBUmxMbS15RkM3Y1hqbGZJ?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T21:00:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão de chuvas no MA, PI e litoral da BA nesta quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY251b2Q4WGJOSkdWS2prYnpDV3Frc0c1RVNhdjlZWEJrVW1IVnhaeEZlNHB3a01ScHJ5YUg0cFFDNS14OWNaX2FoaUFSTEhPejBzRllzT2dMdTB6TGpyWTVaTG9kMk8wRWFQTWgzZlVOcFUyZXNTQndyenlTRURtRURSS3g5dTVEZ3Y4cUtJUjlfdDM0eHFsTXhSaVV3TW1X0gGmAUFVX3lxTFBzVjY5VWlkMlhrbW1EUEZvVjVCQzhWLThIVVpGNmE0eU5qMl90UWRTaUdjd3Q5RkJNc0ZQak1SdDRMbnF2NWs2d084eVN6RC1LOGd3OEZYbWdaTkxZVXdRY1JZMmFVNTB3Z1RrTnFEdVhpSzlNbTBlcUY0TWtWMkxNUGE5Zm85V2J1cE5xN1VJcmZFY0RNa09ab1ZOWG5DSjhCTHJrMUE?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T21:00:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "'Calorão' e chance de chuva: confira a previsão do tempo para o Ano-Novo no ES",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQT3ppRXlMa0xwdmQ0akdnSDl0UFNlblhSa201UVA0WnpqeUFtQURoekwwRGw2UUg5elBaNWFFTFNuQ1Q0Ul9KS1AtWHRIampVWnRvMGpEd3NiR2JINVpnVUtFem9NajJiUVNNZkxMSl90UnliWW43cTVJR3hxOTY2TEpfSllaaDVrblNHT3BwWEJoalZJeEZzQm9aYUgxR2Y2bFFUX2VlZkJBSVF5Y21VeHNWNlZNMUdmY21BRUNEamZQS1BvUlNrS0szNDVUbVgyXzQ5TGVrY0pEZVp2OFpCRWE1MTE?oc=5",
-   "source": "G1",
-   "published": "2026-12-29T20:45:29+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Sudeste para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGU0QzdYcmNSaXdwejNlZGE4Yk1yXzdSVHhnME1TWkVwb0RIaG5pZE91RWtZYThTSnJhNTIzMjlFX0pFS0U4blhsVkZfSlllSExoQnRUamphZmhUOXZVRjdFTGhiT0gzQUdsR2dOV3BBeHlvbVo1dFRXV1g1TmJXS0g3U0VKWDdxMU8xQXJWNkNRaVZFaWhNVFNCNEtPaHJ4c0l4MWRTRGthdW4zSEE?oc=5",
-   "source": "Jornal do Tocantins",
-   "published": "2026-12-29T19:21:23+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo no Vale do Araguaia para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObzRQdVhRN3dXeHV3SkhmRWRUc1lQckZwSm9oR3NIZTJVSmt1ekY2THkyaW9xdWFRdmZCM1dHcXdiTEF4dzB5dFVKRzBrTTVISXJOTXNsUERTZXkzcng0UWdZTEdKS2FqYjFzZnRSVW9OTi1CUkZqT0ZMWTlJVGRZa0EzUHFjUGdBcUZyc0JycGJkdmdlMDUwX0pzbkFic184SDRGVU5EYUlES0llWlQ5cA?oc=5",
-   "source": "Jornal do Tocantins",
-   "published": "2026-12-29T19:11:06+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do tempo na região Bico do Papagaio para quarta-feira (30)",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR3AteEVGeUQzNUJETHlxWDNwMlRIaW80NVEtNFRDS3BtUy11MXh0TnhpUHE4UjVBVUxvY3FJR0lhaE4zbnd3TzdjYUE5YUZwWHhGNG9zWW1DVlJoQjk3UDhmb2VOaVUtcGg4c2cyV2FCS2ZEVldMRDZWanQxWTRvbVY4ZHJidUVEc1F3OEFmbHdtT2tFQ0diMzZNeGVxUVk2UG9xSVU5dEtuSldsQ0MwbnRnd2xLYlZ5V1E?oc=5",
-   "source": "Jornal do Tocantins",
-   "published": "2026-12-29T19:11:05+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Onda de calor deve se prolongar até quarta-feira (30) no Distrito Federal",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2JFeHpjaVY0NGxibjRVYTJtNV9PUElWdFM5M2YwNkdHWlY5aDJMcEFWSk16cmdtN2I4ZWt3WG9fbDdZRFhNRURENnlOOFQtZHFkVnlpSGhIM2VLQU8tbzFzaF95a3RrbUl2VXUwU0ZRbkJaLXVSZ190d3h2VEloMXN4MlVqYjd4aWZxRm9XVk9tc2tWZmw3S1U4NllsOFBzVElWUzk4dmV1eklLOXpkZw?oc=5",
-   "source": "Agência Brasília",
-   "published": "2026-12-29T18:06:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "MS sai da onda de calor, mas previsão indica temperaturas de até 39°C nos próximos dias",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMVVfdjNVQmhCZUM3QzRoMDk2YlNlZGp3Tk5vazJGMElSeXpTNlRjTDM4V3BtYzhFTTFkOU5IcHhHajJhakUxRlNsZGhIYUllMnlRUXBmZDNxUXp6ajRDQzFVZkJ1X2cwRDNEUTE5WHpYTGtHYnJzUnJ2R2QtYkVaVmV2anBuVGVRVTVobjhzazRpQ0VEbjNxcUotZXpuNnhBeDdhMHFrbWUwT0FDb001Y1Jmc0tZUVcycXpKSGR0OW5hRVB6YjJnMG94a193OFE3VFhwbzJMaXdpc1RhNHkxY2VYcENaM2Qz0gH3AUFVX3lxTFBGTDZFTHRqdllybW01cFZfRERIdUsxUUVYZld4WFBpT1hGX0dPNmFIWFh2QUt5eHM1el9oQVRKNGNwNThyNzZSQnhpel9CMjdlM3UwamxfUzdQU1VIX0N1b1BCVzFWalB6MzhubUE4enE0QzV6czJVZExVdnduS3VVVVh3elJJaUF1MDhVVDRfRkNWSDVCTWdwbDhsakE4TFJDeWgySlI0YmdCdGZTVXhmVVREdWdpTHphcFBVTk4yRmNGNkZWMG50SmFoUWZHR1p2ZVlkX1FheG1scGtody0xVHhOeGg5Z0ZJVlkwQ3MzMkhXTjljUGc?oc=5",
-   "source": "G1",
-   "published": "2026-12-29T17:49:37+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Alerta de \"grande perigo\" para onda de calor continua até o fim do ano",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM21pODQ4WUNCSDNQYXBaMVhydUZPTDNWYkVCZGpncGVKeVhrOFQwUXhMX1dORV9RaG9seFhIMVhQSnRmREpYb3QzVF9yb01aYWlJd1JtZlFURG85Y1ZJUVlOdzYtS2ZxNmdoQnZpSVFsdDJVS3Y0NTZFdDYySkRZWHBWM1lSdFNkVHNEUHBwZk5NbVZDZ1A5aTB1eGtxYVpBV3N4SU4yc1doYlVTTFR1LXBxMm94dE1VN3VmaXBXMzFhTVZEd19HLVNrQTVLMnhQM3poaThJU3lMXzQ?oc=5",
-   "source": "Agência Brasil",
-   "published": "2026-12-29T15:45:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do Tempo: Ouro Preto/MG prevê poucas nuvens e máxima de 32°C",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeU9Dbnd1ZmY3MFg2WGZzVDg2SHVxc3RKSjVyN1M3Wmw0QTNzMlU1YkNxVVB1djdBbmY1RWEwallGX19BYk13bW1ZWjNPS0lfNlpaWU04bVpnVnVmenZCbGVTLUZjZFk3MEhjLXNqOGc5dHJieVhtU1AzMVJSTlNJbkU3STBjQUhDTVRPdVZnbzEteE4xUVJOOHBYX1Z5LVlyVGlNY9IBqgFBVV95cUxPcloyRmM4NkxJRFZSdW9vTFZzS1pXd0gzdEpQQ05YZElhQU5YcDN3UWNybjdZRGN3VEFtbV8tQzc2NEdrTEYzNUFSNTVUQzlKMkQxSThqdlVwekdDVjRtWnduUzBiQTBxZWRkeWNQV1RBcl9nYWNMQUtIc1lPSkFtODZPLUpLdmNRUUU5MjVhand1aVN6YWxOdDUtdGJqblBGUUp5N19hcURtQQ?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T15:43:40+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do Tempo: Itatira/CE tem terça com muitas nuvens e máxima de 35°C",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRVZERXp1c0xGRjl3aU91MFdXUXNwblR5WTljYS1hNUM0YUMyNEdVeXV2Tlh0emlCQk9UdC1EVXRvSlRpcmNjZ19oeURVaV9zdmdWVVhsY25lRWtQQzVUREdDQ3R3eDc3Y1RSTVFFcHdranBiNWZsd2NaSUN1aFhnM0dJQXdYcWFYOGNxc2dNTkpJckpHbThLZWZ4R2UyNTlWQ2tTa0lEekZuczjSAbABQVVfeXFMUHBqOTJ1a21UWkdNTUFUTFJYblpkZUp5YWI1aEljcEd5cWZEZWJqWFpxeDF5SVA2amUyLVV5ZURHZDRXcDJqVE5IYUJCS003QmlpNE9tYTlHR1MyRWtBdEJPczVOY1dZVW9USzVKY2Q3YmlYMmZDZExELUkxTWRVT0hBY1YyZkZIVExITFlaOWZrX1NNNTIyYUFlMmR0V1FCbEZXVEVjZW8wN1htTlpsWDc?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T15:12:20+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Onda de calor prossegue na primeira semana de 2027",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaDA2RXRDOWZkUDFyczRycWFvNjcwSmZZR1gxMWJHQklaUGFsVXAyZ2VXTjQxRU1YcGxHMFNscWJXaXNBbjZ3YWJDRHAzelpOWWRReE0xMm5rQW1nWVhIa0ZXWnNtb0swa2Y3YUozcjNtTUk3RFpJRnd0U0xsNU8yd21rRlZHWllxWUZFY1lHTVFlcDRQT05nbUpn?oc=5",
-   "source": "Climatempo",
-   "published": "2026-12-29T14:54:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do Tempo: Capão do Leão/RS tem terça com nuvens e chuva isolada",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWQtdHpUOFQ3M1llU3hkczB2cFhESHNjUktueDB6ZW5rT3hUNGlGVF9sSG9rRnNEcWhmMFRRQThqMG5SVmJaZkFrWEdJanlXeGFnaklDRllUcWJnV3FFc1NWN01WeXhiODl3STJ1NjNTa1F5M0ZpcHNBNnBFX05ic3dkSFJ1a1FFeWhXMlhnYTJIaUhFRjNIRXB4LUw4U0hFdjd5MUpDWnrSAa4BQVVfeXFMTldWOHdOME1yRDRjQ3VyUjE1WXhtZjVaYWZBQ29xSWl3Rjc0aDYtalFMN2x0ek5yRl95TDl5elFFWXpheXJVNXBnTFN2dklXbUNqdVhyeFZXcWc1ZzFCdGh5S2Qtb3pSdE01QkNTWGtaenVqT2tHMFVaQkV1U0xHX0wzbUVkNlNoaWlwT190cGhsYXI3TGVRZlpSM1BmWGc0b3hPR2hzbmhPdzVIdlJB?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T13:44:00+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do Tempo: Pedro Osório/RS tem pancadas isoladas e máxima de 26°C",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTFlkQkRVdkxmakVJRHlhd3FJUW8xQnZiZXhoa3hlT01XeGpsWnVxNTZWak14djhKajE3Ny1mSjZOYXRjSXpraGFaLVYtV0UyX25jZHVxVTZJeXZUNmtITWdtOEpJN0tXME4zSlBLLVB2Z1hxTFhoM2xsbWJ0S0Vnc0p2b1VtUnFsOHJ6NlIta3VMb0dUb1c2d3N1SWVXeGF1ZTFoMExrYnpad9IBrwFBVV95cUxOSWFXOWdsRmRpX2NsdHBrNkRiN3V1UmRpVzgyVXE4cFBhRVpXSzRIRHA2bFZsY3RrOTJGUGFUTjlYUW9zbkRMNjJ1UGxkS1NNN0V1UnMyQ2Fzc3Y4VnBaaW93SzV4bEFfTjNhRDJicWYzbXloQmRvMV8xOG4wdkNhMlh3NGkwNlBwUGhVQm5ULUZlQlR3M3RQSmFpVnMyR2UzUEFrZTc4dUpvSkdxbFRJ?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T13:39:15+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Previsão do Tempo: Pinheiro Machado/RS terça com chuva isolada e máxima de 25°C",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV1o1OV9yWkczeTBYUmdxSWFyMXZHNFFnME41WEN4V1VwLS1wWTMtUDBfUzc4YUxMMjBBYVd6VnMwcjE3UmxYRTFNcktUOWl4UURBb3c5OE1NVFBia3dFZ191MFhNNWVaM1hzYmNVT1FScFFmTXpVa0VNekdhTi1YRTZzVEIyQ2I2RC11a0ZodXdqYW1KZWMtLUlTR1JEQVRsOFQ4b2t6YUI0SmNaMWRrWXNn0gG3AUFVX3lxTE4zSFRKdjV3QjJDc3Zwc25PY2YzaERoYm9qLV92cVpQY3hTZjgycFMxVXRBUTVPMnVXNDMyS1JJRjhmeTNGTDYzSFk5ZHowQXZTMnlOYjZhM3ZuMGRMaFFGeDJOejJPbnN1RUh6WGx1RDk2WVg2dnlfTFdzQTNvSGFiejZDNXd3aXBwWUdmd3NvVjFWMUt1RUhEMmp1MmQ5WWpRbElsRzI0MnM5M3FTVm94c0xwaXFIYw?oc=5",
-   "source": "Brasil 61",
-   "published": "2026-12-29T13:36:57+00:00",
-   "scope": "Brasil"
-  },
-  {
-   "title": "Evening weather forecast | December 29, 2026",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRDFlblBtNWpJS3FLa1pGM3h5T19va3NxVHFnV1o2ekd2RVJkeXptTXgzRHN4bVNMMzNxdXdkSXd0NEpjN0JlTmtnTEdvb2RJY1ItdWcxbkdGb1Z2VWUwV0I1UVA4RDU3R2MxcHM5NmhNeHBlM0ZxZGxTODRxRlFScFc3Rzl1MHdYYXUxalFZeWxFRGxqR1NzVTJIcmx5Z180cFREWUNISGhoaWVHREE4VXJ6UF93QzFhX2NVSFp2WVNPVkZa?oc=5",
-   "source": "THV11",
-   "published": "2026-12-29T23:27:39+00:00",
+   "title": "Nor’easter Knocks Out Power to 650,000 as Another US Storm Looms",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMmJzcnhteENQdVBNcU9JdURYdXc4S2V1MG81dlpvRmVYYm92aWY5VHU1UUFncnp3RXZxYlpkbW94TW5KRFdRRW9FMlFwa0s0YjNyajBOeTJZTVkySDdJOFN1ajVpNFZiR3Rac2VVZnBpTExiSTJuak9BeUpZaFRfX2ZqV1ZMOXRjZ3pVX0ZfcmExOTh5OVl5bmEwMzlCNHZEenlkOGhDYnV0VWZ1R1ZweE1KTXBCdw?oc=5",
+   "source": "Bloomberg.com",
+   "published": "2026-12-30T05:19:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Cleveland area weather forecast: Sunny mid-week",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQkhWUnRkS3lFRWtSUkVpY0UwWWp2RTNFOUxqREdPVUFxSWMyLUZmcEdyN1dGU1VaclFLeHdXV010ZzNXZHh4eXRKUnhmVGtvQkN2Tzg4c0ZLaG1OV3ZwMWZ4bVpzZlZvMkdDQmJsN1VaSENFRENDSjd0b3hfVGs0NGp6bktacnRNazg5TVR1OW1jaFRid2lXbGVLTFg5SEtPdS1JSk0yNWYwYXdSRjBJNFhhUGVPNkM5X0tCUFVidkdJTE9Md1NCbWd3?oc=5",
+   "title": "Forecasts show peak rainfall expected New Year's Eve",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQQ0RVdFdLYkpkNVRnaHJ6WE9UOFc4WVNtXzN0dmFGOVVZY3JGVW9zRnk2ODFoWVVFbW90WU5Md3BqX3VzX084cS02SjdXSWlrTkFpcFdMTjNBY1pwTWV3V2FmUWljUjluUEprVzd0WnYybGtjWFhvMzVaNG5tYzBtMGRzN1dWT1BMeGRyQ0RCZVRIWDJuQmfSAZ4BQVVfeXFMTXRxNERtZHhXTU5ZTkVwc0lVV2xLenU4ZmxSOGx0dXpRM1piN29MbzUzRGF3cFIyVV9rdXJ0WmdGR2hiY3B5aERwblJvLWVYcU9TblNDcVZnNmtnbHBHWFVHdjV1U2c1QTZVLXpIV2U3YXlEQXJSTlRDMHFjOTQ2SlVNYUI0WHFjV0NNRlBSQjBScDVPNm5RTHQzR0Jvb0E?oc=5",
+   "source": "NBC Los Angeles",
+   "published": "2026-12-30T05:06:26+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Massive storm moves into California with blizzard conditions and heavy rain likely",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOR0JwT2lnam00MFdPX3BsYktuQnAwbllSR3BrdWRucjhLZ0dJUHdvemVNMkk3aml5WGpJV0txcS10b3dLUHNRTHNkZnVZM1JXOGEzUHhsaXZnVFhiU0JBcDRoY3djU1hGOE9IckN3NkU1M3FqTmVBM3g5ZDJERURHaURYa1ZSM294V0U3bFJ4SGhuUXVNV0l0cnlHUVg5SXBmV2RxS2R4bXhBWHVRS19mNnNOWlI1cGpYQVZNLTNZTzlKdl9YX2IzZGJ2ODhCclJMMmJjLW5ab1BLYWtCc0JNR3J5cVdLU2Q4OU5mem9zYV9jS3dCVV9NdjRMWUVkZHFfa1ZaNVdqZlhPZHhl?oc=5",
+   "source": "Bozeman Daily Chronicle",
+   "published": "2026-12-30T05:01:06+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "When will frost and snow return to Latvia? Latest weather forecast revealed",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1RmSGpMSEhhdjQ1d0FvQ2lBNUZBQ1c3UU9aeGhJNFg0dmhQbU9tTFN6THItS1VYVkZuM0tPa29jNnl2Y2R0bmt0RFdENHRVOXhmeURmWTd5Sm1SVzAxMjlIYUpvLVJWRjJhMklXTl9jbF9Oa2hIZWlPMkdaSVpJUVZWV0F0LWFHWVI5X3IxNmVIcFN5dXU3M3U1WjNyaERwSEFwZU5SVkx0LVBId19z?oc=5",
+   "source": "Baltic News Network",
+   "published": "2026-12-30T05:00:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFp1ZkRZcHprZzVqZkViTDZFX0hrQlFnWEJIeWdLbVZCejl2dHpGQjhaMTRQNVY3a0dOTGp4WDJheEQ0TXlxcXl5cjRMNWFid0l4RWdScU9EUVhtS3NZLWw1QUx3dHlJY2hsVlpSN2J0Rk5OYm1Ud1pnaHVsazJwQ0Q1dEZTNzhfQ2Zza2g1NFZ0cFFPZmhOY2M1ZjJpUVdLYUdfcmlR?oc=5",
+   "source": "NBC News",
+   "published": "2026-12-30T04:58:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Joe Veres' 12.29.26 Late Night Forecast",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYjdmeHVGcjc4VWdsVkZLVFBBcUV2Xzl5dHdua29vd1NEaXczVUw4TEczX0pab2R5WTFVSElWTTBTeVFYVWtTd2JtOFYxeUV1WFVJbUtKZ0NMYXhlck9lZUJxeDNRRERIUUZXMWY0OFRNZXdESnZPZzVETkR2NkU3bHlwTS0ySG1XbXRFSEhtc1diWjQzSGUxRFNJTTZwQlVYLWo1UlVMNEdMWUE5WjEzYWtzWEh5MTJUendrSDljUUtJdE91NTR6cDhB?oc=5",
+   "source": "WENY News",
+   "published": "2026-12-30T04:53:03+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Rose Parade faces 'unrelenting' storm as officials weigh plans",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSlZjaEhiMVFGVXBNV20zMEhhenBFelJPVGw2cTN2ZkZxb2pYVGYxdmg2Vkgzamw3QXNPUE43cXJIV1FjTFNkdmFobjk1enkzSnBQQlp2M2NZN2piSnBPUXcxbEo5bl9Bb2cyUDFncEJKUTR5YzRJZmhZR1B2b0pXbUF0ZlRYTnM1TTdKWG8tZjZJc3E1QXNBdUZia0lFbS0xN1c2WUVqT29Kdl9YOFN2c2pybGlNV2c5N3ZzcnZxM0o0QWlkemxqQ05Idjh6SENs?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-30T04:49:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "First Alert Weather: Overnight Forecast",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oTk4yWE5JUENaZU5BSW1HajFfMUZLR2liY190WGdoX2dobXBCNXAwOWcxa2doaDhkOE1MeXlvN2xzTDRZRjBuM25ORHlJUQ?oc=5",
+   "source": "ABC11 News",
+   "published": "2026-12-30T04:33:56+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Rose Parade faces a 'life-threatening' storm. Officials say they will decide on plans within 24 hours",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLY0E1cnc2UUFDbVlQcTc5ZHhrdVgyYVJKRHY0VGRsRE9zSlVVZTZwRU1NaVlfNmNXTU5UNS1hVDB2WjdoMUtWVmRJUlo2aXl4MTBodG9UVFUwS2NnTTlVclhCYmtlQ2pTOHM3MGMwNzZpcTI2SWRfNm91WXNiRVU?oc=5",
+   "source": "Los Angeles Times",
+   "published": "2026-12-30T04:29:41+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Rose Parade officials weigh possible changes amid storm forecast; decision expected within 24 hours",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ZUEljMFdDcEFRTFpJMmNxYzJiMG5SODA1VkpFeHVvZG1PY25UNC1JWXhvTHd3QVZZMTFoMC1waWtvblFDdFYzQlFnUW0?oc=5",
+   "source": "ABC7 Los Angeles",
+   "published": "2026-12-30T04:25:35+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "More sun Wednesday ahead of a cloudier 2026 finale | WHAS11 Weather Impact Forecast",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNR1hNOEI0bXI1aF9mUEJPSl9BRGlwS1M5N2RWMVR5dEFJMGI1T1lVbURRTUxrSjBwSXdNRmt4QXFpNjhJMGRVUXM2SDlnN3QxaXJBd0ZsaGxqbExWRVZ4Z0FVUHJYcWRsUXhlSVpWVlRoaGdoS3pleGNta2xsS3liOHVCWkVYOU1jUVpnMHZ0S0FaT1FxOHI3bkUwYXpfSVI2Qy1QbHBXekZwemVxWDVGQ0huaTdhTlZKbEVZQ0kzZlUwelBJNWk0SU54cXJKUGVYVjVXZkVMN1dBYkp1cUVBNmRQTVpDNWtZNWwwTGJuNzk?oc=5",
+   "source": "WHAS11",
+   "published": "2026-12-30T04:20:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Cleveland area weather forecast: Quiet week with above-average temperatures",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMGNjVEFnRmVqeHRST0NJUDZNOGRkc21uZWRsSnRUUDduTHNBUTRPYVlELTdCcldGV2dnbDNwc0ZEakcxOGFscWFlUGt6WkNGRmhidlZsZkg0dTlPdDJUMnhpSlotd3I2OFhmT1BDeWp3UGFrd2h0S1didDRRYVJCa2F4SS12MExQWVVLT3g5TVRPd2FvZWhYVWhlOUxpTlJCeGNValZVdGRESXRoR25jUWRoUUw1aS01VFoySEFrTUMyVXBEXzlZMnJNX2NYNEtwUnR4b3JmeVBuSWJiWmJqaHVmY3liSDVnZzV0YjlMVQ?oc=5",
    "source": "WKYC",
-   "published": "2026-12-29T23:21:00+00:00",
+   "published": "2026-12-30T04:19:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "69News Weather Forecast Video 12-30-2026",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZXJYZm9DNkQwLV85QVdSY1dNZ21RZ2lBU1FMVktBbjV4ZmF0eVJlY2VyeERvaG5vT3RqLUNncFlPbUxFc01WUHNBb3BpYWt1QUZaem9pRmw5SWRTdFFNWm80NjdkMjRxODBEUC1Oekx0ZUs4TFlWTUhjcEtpbmVyUDEtbzlQZUlaVDhfdWhQa0J2MG9hTUJvQkJMV3RlZXZRZW1EMHhsUTk3UWpuZS15a0VtNDN3ajRyQTlHSjJJVFR5dGtTR1B0X1VCa1I?oc=5",
+   "source": "WFMZ.com",
+   "published": "2026-12-30T04:16:05+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Rose Bowl weather update: Powerful storm threatens Texas-Wake Forest CFP game",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWkZ0UW1fdEwwa3NTZDhjblNCR3N2TWJDVXFXcXB1SFlyeWUzdXVwYkdpMm12blFld196dnQxeS13VjIxMmc5eGstNTdzNTRfYTVEUUk1amFRMWZ3Y2pfWnZzNklOc3RkSEFfUGVHUEFOMXNBOU9vOFRORU9zdWZWOHBfbmNMWEhPWERITE5IdFhEdHg2RXRWak5uRkRkV1duSzZzWkJVZURaQzNtd0RkR2dB?oc=5",
+   "source": "USA Today",
+   "published": "2026-12-30T04:03:00+00:00",
    "scope": "Mundo"
   },
   {
    "title": "As East Coast recovers from deadly storm, the West hunkers down",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeDNzNk9Pdm9KZXhGVVRCR2oxWHZhc1VFRDEyZHFYM1JaaDM5d2dEMzJFNWNjWEZzWVl0QkVUVmVsOHlYa0tlU182TkZ4MG4wYzcydVNoTWtnVU16NTlkUTEtOWdMSmtpQ2NqRnl3Q3hSTDFyejFRUDc3QXdaVl84Y0MwSmNCUk1MNlBtNXpUcC03bmlYaFlfeno0TGNpR2hzbllpeTVFZ2d5MUhsVFQ5bFhpTmFHM1k?oc=5",
    "source": "The Washington Post",
-   "published": "2026-12-29T23:15:54+00:00",
+   "published": "2026-12-30T03:58:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "DFW Weather: New Year's Eve forecast looking fantastic",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGJaMWFtVExtenA4WFByRThpekNyV2xZZUVETW5Pc3BvZ1BmYWhmX1kwTENEb3duWVJKN3h5ckI3b2w5bFdLdE1ma1RWc3lIajNpS3pic1hyNk9ZeXVxeElGNUZhVFlLampraHdCc3QtV3ExeGFmbDBrSjBHZE5FY3hNX01ZOG1KWjVkSThLSkRGRzI0bS1wSF8zRm1KaFV5dXV6MjdNMXNGNG5ITnh0X3JlY3NScGJ0MEZ3TnV1YWRLUFBNSUw0?oc=5",
-   "source": "WFAA",
-   "published": "2026-12-29T22:48:06+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Orlando AM Weather Forecast: Wintry chill Wednesday AM, Frost/Freeze likely for some",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmdzRlQ3NuWHE4VVFoYXlKQWxhUlM4WVR4WWQ4Vi01MDlXUm52R3VUVVdMRlg4V0VKRmFYazhKbVVmWWJLV1hzeHY1cHVEZlRieGoxMnZKRFFybU9YdTlXVTBMcjlfZ9IBa0FVX3lxTE9vYVF1VHFQVUpvYmNtUGR4M3J4ZE9tYmVoUjI5M3hGYTlGNk5QaUtpbnhYMnRkSTB0cHlaM1UxUTNQbnlWbDdiNjBSTml6bDRVYlVkSjlHeFRSazJIQzJ4cWlwcHBra2kzS3Nr?oc=5",
-   "source": "FOX 35 Orlando",
-   "published": "2026-12-29T22:42:03+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Q2 Billings Area Weather: 2026 weather departs quietly",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQUUwQnlYdXVvNFd4N0pmVVFTTEd2QTJ6cU5jZFhPZzViVHB2UVVyMVpRQTFrbFBhMGRLWjJHMFB2WGVFNWpRSnM5akYzVzc3LWdKVUhZbkZuVjZuNG15RnRfQkZLNGVyX1FOakc1QVMwel9sU3dEN1U2YUpWV3lFcjFIYy13dlBHMmtUeGl4YjRuSUNvaVM5UFd5bmF6SVE?oc=5",
-   "source": "KTVQ",
-   "published": "2026-12-29T22:37:46+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Storms to pound California with heavy rain, blizzard and 12 feet of snow",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOS29WQlNFZ0hPNnM4YXBid1AyeW5Oc1ZraVZHMEZTdkJVNnVweGhhREctOE9GSVByRG53UnNRY1FNaUNyYndyWG1aTE56dUZBczl6bmkzTk5ZTkdVQm1vTENlVUpNMFRuQjFPWWowaFhfTEluRXBQeEVWS3FUV3J5V3BNTVNrZUExSUt5TjFjWGJEaWt3MEZQdE1PckJNdENt?oc=5",
-   "source": "The Weather Channel",
-   "published": "2026-12-29T22:37:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "The Rose Parade faces a ‘life-threatening’ storm, but organizers don’t plan to postpone",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBLY0E1cnc2UUFDbVlQcTc5ZHhrdVgyYVJKRHY0VGRsRE9zSlVVZTZwRU1NaVlfNmNXTU5UNS1hVDB2WjdoMUtWVmRJUlo2aXl4MTBodG9UVFUwS2NnTTlVclhCYmtlQ2pTOHM3MGMwNzZpcTI2SWRfNm91WXNiRVU?oc=5",
-   "source": "Los Angeles Times",
-   "published": "2026-12-29T22:29:45+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Cleveland area weather forecast: Dry to end 2026, mild weather continues into 2027",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNLVBNa1JtUHViNXlQWDRia0M2dlBVclNQYTJSWXZGVnRKUHZUSTBUSDZhZ0p6SmtoT3k5ZFRhdHdjTU15cXU2UVpVWVd4TXI1VXJmY09DRTVEckMzTW5yTkVROEVGdDBvQVRtdC1XRUlmNVNJOXZOZ2pHaGlaZGc5VllpcVZPdEFGTWlLSGVTRkdId3h1Wk1lY2FYQVZfVmZfLXhhM01aRGhmbXNSOW00M3B6T2Z5bkdjTmxsTk9UTHVvRzRRQU5JcEQwRFZmS2VjSElPUnozeFo3RnM3UWQzbTlXQWFKb0dHQjJTb05rZGhqanVqN2FN?oc=5",
-   "source": "WKYC",
-   "published": "2026-12-29T22:23:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "WHAT TO EXPECT: Strong New Year's storm to bring rain, wind, heavy snow to AZ",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnIxX05ZbkhXZTFMejNWVWMwRWhteXMtbXJqZFBzbVpubm4tLUVHQTFFSzdyNkxablcxbjJLOFJFMGxlbDJwbHJZX2N6RWxINjRsdExkb0ZGZEViandCeS1sME1teDlNdFRad08teEFMazBRSEY2NUEyd2dBbUVuQ3poaHlvanlKWEUzS3F1SXR2NG5PWDd0a0ZuLWhfN19lLUphLVBZaG9rcUVYd1V4UkhR?oc=5",
-   "source": "ABC15 Arizona",
-   "published": "2026-12-29T22:20:44+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Rain, gusty winds headed to Boise area as new year approaches. See storm forecast",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sdGFnWDVORW0ySjJ0ODd2RFhlM0hCVGxnZnlPUW9JS3Y1NGYzd0xucTIzYnVZWUVmVXBpSjBUZ1g2eTYyRjlWQWl5SEdOWW5pWEJ3SE4ya25PX2t3UVE0c2ZTNGFzU3RiRG1NWGVrSmxDUkVEZFI2QVN30gF6QVVfeXFMT0c1am9lWlBYNHhMMXZuSzdVS1FDQkN2TmdVN05kNS1tVURwZFdaNmItYk1JXzAxQVJTd3RkTEZ1eUpYc1J5eUNNUlBzdFdhaXpZNUJFZFhydjhEX2h0WnUwQnYwRUtFbTM3SWVnQ3JieGRYeko1Z2dNY3c?oc=5",
-   "source": "Idaho Statesman",
-   "published": "2026-12-29T22:10:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Evening weather, Dec. 29",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc1dPTk84NEtya0kyR1gxcmxyeUVhLVRhZGVwUkNvWmpfY19YQnZqZlEwUTk5ME5xeEFvREhtQWthYnVIRlIzZkZHc1FGbFdFY2lQRVluZEFRRUhPTGoycjkyczZPWDh4LWFzV2VXWmVzNTJKSEJsR3VYQ25qNUNWUmZna9IBiwFBVV95cUxQbXFDYUFac0cza18zU1UzNmthdG01Zm9YY2RXUnpFaDRfeG1DSThWbklxNGJiVkdRM0lFSXFSY2o2Wk5veHhjZ3ptWGQzUXF1Ym1lQ2x1aHFfVnVHTVRTS3JHSjFaUXZ6ZFFld1FCT3NfbEdmQ1BnT2Uzc1pyUW1jSDJTTzNTWGplUWIw?oc=5",
-   "source": "NBC4 Washington",
-   "published": "2026-12-29T22:04:47+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "ABC-7 Storm Track Weather - Beautiful Finish to 2026, Rain and Mountain Snow Possible to Start 2027",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR2lnUlhGbEU3MnNUdjdSZDB6c1hHeHRzQThlTUVXano4eGo3UWYtMlM5VWp3M2VmcjBtY3ZZUzdYV1FQd2JTMFJXTzNqSEdmNjJfN2J0M1U2Yy04Zmh1REV5bW9jVWg1ejdRNzgzU1laZVVCYVNIYWdLRWN3Vy1YbWl3WV9RR2lrS3dnYUVvckVSaGdPN2RLQmdkc2VhYW9tUmhnOE5wb1dITG1NT2N5UzVoNlliUFp0LWNVcy1qbk43MkZNNHNubHNzU3ZuUQ?oc=5",
-   "source": "KVIA",
-   "published": "2026-12-29T21:50:36+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Light rain and snow in the forecast tonight - WBAL-TV",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTlZ1YWxRdmxRMExTYzlrbzcwUzBiaHZad2ZiS09zV1h5TmVjbVJDVFN6UUJDNm9nelFhcVdVS2FnaVhKdThfd2VzajB1TmZnWEVTMHk0Y0ZtZEhvSVJiQlFId0dmQ1lLOWNTbThLZ3MzZ0VHVXo4M1BqSHltLWNmY1pUSXRkUXA0RGdj?oc=5",
-   "source": "WBAL-TV",
-   "published": "2026-12-29T21:35:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "We are tracking a storm for Friday night/Saturday",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYjRsalZVaVZLS1VFajZXOFNLUGh1MFEwc1VYRkN0dmhPekpndjB2b2JqNFhTNlk4bWF0SzZYRTZUTWw3NG9fb1hvUWFkTzJDb20ybGxVX1FJM2QwREdPOFRTeGhWU3oxZkhEem1XTU1MWVU3M2Q2WVZZQ0dqbmpJYkFLaGUwQU1JSVdkcVRCNFlxbHU2MWgyQjk1ckM2bUFYNEFXOW5xanJuVUw1ZlBqRXlqN3Z6R3pVS1BPNFlmT0QyTkhtak9B?oc=5",
-   "source": "KVOA",
-   "published": "2026-12-29T21:32:43+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Storms to slam SLO County with heavy rain this week. What to expect each day",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAzV3BfRU5TaEtPRzUzcU04N3A4RkJ3Mk9Zbzdfa3JSNEMtZWxpdXRrRGpJaFNhZ3AydjVsdHc2dGkwYS1OQ29ORzR2UGk1VGZBLWdLTGxNNzNJZ241RTNHV09sLXVsN3NEVWpCck9qbHdQdjd4SFRnV9IBeEFVX3lxTFBDSUF2QlJ6ZXVVeHh1bzdidTFON0JDclpyeDU3NTdPSi1DTUx4a3A0VjE4anJ5SFc3Tmt4UE5NN2hzZkN5bUU0ZW9sbmZPNFB4T0xFZWFKdTNZOU5WM1A0MVprNURhLXE3S0RiNG9rZ1RlNTB3cDFEZA?oc=5",
-   "source": "San Luis Obispo Tribune",
-   "published": "2026-12-29T21:31:00+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "First Alert Weather: Afternoon Forecast",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLeFJ6WnE5dnM3eTkyak9YS1JtcmNvS0tXMG85WUI5c291T2xZbERUcFp3elJWR0t6Y29KSG9oZVluMEdPNkQxVmlLaElXOE5aYnZIX3VqeUtzS3ZndHA1ZlNWRGdOZXNNNDdUWnVpVjFLVnhx?oc=5",
-   "source": "ABC11 News",
-   "published": "2026-12-29T21:30:22+00:00",
-   "scope": "Mundo"
-  },
-  {
-   "title": "Los Angeles park cancels popular New Years Eve celebration in anticipation for brewing storm",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3FuQ2xOVDktSFdBZzF3dGlRS1IyMGNpRmtMYWJ6Tm4wdDlCN2VkYURtdjB2RHhpVW8tVUFuMERZeUlJUHVFWHg1VjBPUDRiSy1KYTRJaFpGNC10aFRwM0ZQZ3BIQVpZOEJpMlcwUHFWLTJnbGY2SWNhWUdNNUZrd0otUkRFa0piVXh0STFpR2JXb3AySEozVjRRUmfSAaIBQVVfeXFMTzU4aHZEc3dNbGtKNzFYTVhodjJlN0s3X001bHRVYUVIN2lfeUtFMk5SWmRWRVNOZlZSdW9STjU3NmtIODA0UDl5SkM1MHhySVI3YTV1ZjBISlhCSDVHMXFzeVZhSWZ2VUhGYVJEVUxkMDJxUl9UdWRkemZ0TEVhRVE0Y3FXbkZ6STZ4UkFPaEFOMHJUNUN6R3ZQdXpsVTVON293?oc=5",
-   "source": "FOX Weather",
-   "published": "2026-12-29T21:20:00+00:00",
+   "title": "Dallas weather: Dec. 29 overnight forecast - FOX 4 News Dallas-Fort Worth",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKNVRibzVRcHBRYWcxREhSN3FEVFFaNjZ6emJITTVxUmRNSW0tc2hpekZoVU9WLXQ2ODNnN0VyeUQ4Smg3TzAwMW5MRkIwUHpoalBCUjdlOG1rUUNSQ3FuY9IBZkFVX3lxTE5oUmprZmEyQ3BVM0k2bkVZbkFkRkNURXEzLTVXZXBXczd6M1BYVGpOaTJQZ2pHVHJrc2Z4Tk8zLVdocWdJZkMtcWhiN005VnJYZVJqbkZKdTBVWkNfRXNISFVKakNKdw?oc=5",
+   "source": "FOX 4 News Dallas-Fort Worth",
+   "published": "2026-12-30T03:48:57+00:00",
    "scope": "Mundo"
   },
   {
    "title": "Weather",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91aWwxcC0zNGw0RHBFaU1CUlVmajZJSW9YN3Rwb2F5QktGVW5JUzNIZnZzUlpGcXhIUHVJc2tqUkxpZlVFWVJkUzJPc3p6ZjVaTHpZQQ?oc=5",
    "source": "KATC",
-   "published": "2026-12-29T21:08:15+00:00",
+   "published": "2026-12-30T03:41:32+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "NFL Weather Today: Forecast & Betting Impact for Every Game",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TLUJ1eFZUd21RNHh4U213eV9uQm1MTGxvaGNMT2hJOUV5SlQtVnhpSURyUElINmNVSUpEd21SWmVsUjJvRk5BMlZtbVg2cFVwWFVsNW1EMEpGWVRhTmFLSmVNaEtJb1F5c1FSTHpOcXFvOVNM?oc=5",
-   "source": "Sharp Football Analysis",
-   "published": "2026-12-29T21:07:45+00:00",
+   "title": "FIRST ALERT WEATHER: Despite clouds, warmer winds blow Wednesday",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMUVaVlVrZ1lKRk9GRmRuQmlNc3lJUGxpdVZzQ3VuMVZfUk50WHR5c3NvdEZfVmNNRlFiN21TeW9HWFpubjZZc2drTFAyLW9GLVlpWmtuQzN2Skg1OU9VREQ4TkZLNFZwLUNySnRVQXYwTFhBU2hZU210ZEZhc2l2LWEyVVhJRFBTUHEtdGlEaWM3cS0yMnFLN19B0gGuAUFVX3lxTE5EUjU0Y0hIZ0lucEYtX2JkOXVBU3JSVGFTWFFmOThhUUw5VXNfSXBwR2FoSTVvaXljSE9LQ2JtNkd3MXFzR2s0V050ZDVLeWtmWUNlSWlDTG55RmFfTnZuQUdnWmdvZ1lEUlJGRFEzbFZVM1JyeEVMdlllS1pGSHJsVFdXLUVtXzJhak9mNk5mcl9HZ0FnRjlwSGRYLVAyVmwzWWs5S0RuUW9nYWFYdw?oc=5",
+   "source": "KY3",
+   "published": "2026-12-30T03:33:53+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbHpOMll5ZTgyLXNueHJPY3NTT2EySG51TUZjSDhEOGRLMHJZRUYwbXEza0RmX0dWV0V2WWtYQy1oT1dkVWt3aUFnWHlyVW9sNDJWOWhsVzdUdHpnSkx2cjh4TWE4QnJwUWJlRklGeTVMQUNxcVRWWDVZVmNBUE1aRGlzZW9rSktJcUZQN0RPYmVUQnI0bVA0Rk9MVG5Kenlubnd6elpQR0FaODVtc0p4QUs1S2JpUmFi?oc=5",
-   "source": "PBS",
-   "published": "2026-12-29T21:06:34+00:00",
+   "title": "Nearly 10,000 SMUD customers lose power in Sacramento County amid stormy weather",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFF5RmdZRHluZFlfN1JERTZRQ21SVFBCVC04ZjFDZndEcnpzZm9UcE1YLWhqbmgwNnotMWJtaDhzNERVWVRvaGtldndDbGo1TUM1WjF6QlVNTDZOSjc1R1hJZFVQTXdhNHB5N0FPZFZEdDVZU2RoVkN0TC1jeE4wWk9UaXJ6Zw?oc=5",
+   "source": "KCRA",
+   "published": "2026-12-30T03:23:00+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "First Alert Weather",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9NdFdNbXFGSWxkeEZSV2VRajZzVVpHc0RGUmt6ZlF2STJjaE1tb09CUE5CYkpYNndmQzlqMGZrQUhwN0Q1NEpNOXNraXZoYmdGUUpBUw?oc=5",
-   "source": "WIFR",
-   "published": "2026-12-29T21:03:29+00:00",
+   "title": "Rose Parade officials weighing all ‘options’ as storm barrels down on Southern California",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0dYZWNzOEFWb0FtTVVRMHpxeXB5cFNsZFp1VG9KRDJOY2lCdU5wcEF1a3Nfb1pPZFpRSGVMT0dRakNGTVNNTkw0VnFMUktGSDVQbW5faGJFeEJjXzJqMjYxbXJLQTVrNFpIU0NSSW5zc21lY2xJZnFrdG5vRC05OFl1OFlBbnl4U0pxcUJzZjFnZk9TLXZpR3g3eExlbWFKWkVIVTVnSjg1VmFVaW9rNkdRdG80Zzl6TkdSY2JR0gHDAUFVX3lxTE5YM00xRTRjNWNWQ2lwcFdBd3c4RlNfdElRZTUyc1ZZaktXdjVqa2M0d2Nsc29EUEprNnhlUVlzRXp2d3JaWEc0eDJiaUkzeHJoeDhBcUx3M3Z6VHlwMF8yZnJjQnFlTmdUYmRCWjhsR0VGOUh2QjFUVHNuQnNfQ1NKZ21CWmN5TTNhYUs4Y09VTXFmX0k5cWQ1dDhLUUV6OWhUOE14bTNHbUNQOWxQSXVUb0RvYk03UDJqdHJiTUYxS1dsTQ?oc=5",
+   "source": "KTLA",
+   "published": "2026-12-30T03:14:27+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Breezy sunshine today ahead of a quiet end to 2026 in Brooklyn",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVlsUlcxeGd5ZlJYTk5Pd2VuakZqZDFmR0piTVJocjdIS2txektTMXQ2M3ZWbmNPdFZqOTJoUTVQMkgyQ3FDc3k0WE9SSlZ5S2p6NzJLbnFMbTBYZWhpZnAzYlZENUFaazZlTWZGd1Q1azRFUllNY2x2bzVNRVJjT1JfaEFHUWg0X04wR1NvcGl3bTZqUVRmR1hZRXBXNFE?oc=5",
-   "source": "News12 | Brooklyn",
-   "published": "2026-12-29T20:49:56+00:00",
+   "title": "San Francisco residents encouraged to stay home as storm sweeps through Bay Area",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZjhLX2p0eWo5UjRWM1VlNmdoQ3JFS01HcVYzeC10ZWJBOEI2eldRNEN0WF9maDZRMV9RZWNaS2ZrSExrZEJVVEVXODhad21DOElHaXViaWp1elpQa0lKbGM3X1J4OGdPUDdYUXlGcnFWYnh4bktLUlgwaFJIT3V6SkUtYUN2NUU1YTNoczlBaw?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-30T03:02:50+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "Evacuation warnings issued for several LA wildfire burn areas ahead of storm",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQVhrRGo3MW5mUlpOeFRqU2lxTHNiT0g0VEpyeVFEbF90NVEtS1J6WnBEaG5zSWpqeHBERFVFTV9sRXk2NXhMWjh2Q3V3a0pOV0Zobzk3RzBIbm5XeUViRmMxSHhOTmkwTDN1S19aeFlndUFyRTh3OVlybk5FQUhVNXg2WWxwTElCRG1rTk1MM2luYk1aZUNIbHg2XzZ2Nl9iM1dfblVqWmhQc0I3bkU4MVVIVFRpc2vSAb8BQVVfeXFMTmdDdEhSZS0yV0k3dkhiZV9nQVhScE9oRlAxYXc3d0N2Q19xRmd5U1JNQnBNRGc5TFR4Z1RMcDdnVVpvZ3FiUldTSjBNYnU3R2F1SWdGLTdRcm92bVlkWGROR3QxU09jdThsdWR1YnZBLVdnVFAyY25sOEw2bnlKaHBfVHkwWWk2TWNYRGlJZk83YlhSQ0w4UURxS3hlME9jWjB2TlpZNnFabmVDcEhrZTNrYlp6cG9LNnNlOVhVZ0E?oc=5",
-   "source": "NBC Los Angeles",
-   "published": "2026-12-29T20:33:20+00:00",
+   "title": "Tahoe blizzard: Ski resorts to close, grocery shelves ‘ransacked’",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMzdpMUYycmVnMFA5NlNMbVpPaVdsZGhwLTVLN0ZPZWlKZWRTWEUzLU1xaDE1eXFkb2ZfVWlyQXZ5U1NOQUQwNjVGcE9WcjJWRmNra2g1NW9fcEZ2UG53ODZtS2x0YlNTSFRyN1M5OTRxQjEwb3BCdXpWd1dNOXgwUE1oX0RfWXFkNkZpYWc5UGFaemlMTTBmVEVn?oc=5",
+   "source": "San Francisco Chronicle",
+   "published": "2026-12-30T03:01:04+00:00",
    "scope": "Mundo"
   },
   {
-   "title": "N.J. weather: Latest snow forecast as weak storm approaches region Tuesday night",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYmI0SlgwM1BhVGRibTg1ZlNoSjg0Z2dHZENCN29jdW50ZWk3NjdPTk4wbnlIYjVnLWlCdTVxOGpWb0Ytc1RhekMzLXgzREhwc3UyenRMbnNLM21YX05xOWU4NkRpRGRIZ2RYSE1pb0hLTGVqRVVwdTNOOFlfRDAyZzhaYm9LdjhyajZUTm1iYWZvQU1BTDZVTXpCMjZ6YkVVcm12eW8zTmtSOTJYdVhlbkhnWnFMYTcy?oc=5",
-   "source": "NJ.com",
-   "published": "2026-12-29T20:30:00+00:00",
+   "title": "Rose Parade officials say powerful storm could force decision on whether to postpone parade",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONElyX1ljY1p2S0YydEF5OUpnNzdPUTJxUTdmRTNIdkRLcU5JV1g5RVlzSlBFbnh1UWE5WFhqTnBDY2JYUE1PQnlxaGVpZXJ3WHdNWG9ZRWlaSUpaWE9DMWFpZ1BZa0dQblJSX3NHaU9namtadHFxUDM0TXVUaEZqRXo2TlN2OXhzQmZYcXhIN1cxUFpjNV9zd3VLM2hUU1pVV3VNc3JBUnNZWnFIc2ZQYk9oZw?oc=5",
+   "source": "CBS News",
+   "published": "2026-12-30T02:49:00+00:00",
+   "scope": "Mundo"
+  },
+  {
+   "title": "Rose Parade Officials Weigh Schedule Changes Amid Storm Threat",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWmtHZXlqS0Y2SmJFWnRwd0dSbHBtVm1iMlJ0QlRYbnBaM1pqajJTdnlQSDBLNnhkVXhxa1B4YjFIQ3cxbVROei1CX2VYTWJRLWlyWnY5UU1ta1VQZmphcGhadElVdHBpek9VRzVua3l5OTlQakY2YVdHWnBkdi01NHdqbUhEZTczNk02NXI2bkE2NlY1OU5iMlRnUHBUbzd1LVMwMXJn?oc=5",
+   "source": "MyNewsLA.com",
+   "published": "2026-12-30T02:42:24+00:00",
    "scope": "Mundo"
   },
   {
    "title": "The Atlantic hurricane season runs from June 1st through November 30th.",
    "link": "https://www.nhc.noaa.gov/",
    "source": "NOAA NHC (Atlântico)",
-   "published": "2026-12-29T23:22:07+00:00",
+   "published": "2026-12-30T06:01:27+00:00",
    "scope": "Tempestades"
   }
  ]
